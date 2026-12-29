@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this Lean formalization using the version you checked."
+type: software
+title: "Large-amplitude shock profiles for the hard-sphere Boltzmann equation"
+authors:
+  - family-names: "Wynter"
+    given-names: "Dominic"
+version: "1.0.0"
+keywords:
+  - Boltzmann equation
+  - hard spheres
+  - shock profiles
+  - Lean 4
+  - formal verification

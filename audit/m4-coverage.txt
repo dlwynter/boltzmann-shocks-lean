@@ -1,0 +1,4 @@
+Shock 246
+HardSpheres 30
+OAI 96
+Root covers all library sources. Challenge digest, definitions and 14 sanity headers match.

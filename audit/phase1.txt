@@ -1,0 +1,59 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+aa5232b7b625ceda39533a8e9642d5db7524e90e7eb93e3bf1afdb91f3928b8b  Challenge.lean
+
+$ lake build Challenge
+⚠ [8924/8925] Built Challenge (25s)
+warning: Challenge.lean:113:8: declaration uses `sorry`
+warning: Challenge.lean:118:8: declaration uses `sorry`
+warning: Challenge.lean:127:8: declaration uses `sorry`
+warning: Challenge.lean:130:8: declaration uses `sorry`
+warning: Challenge.lean:133:8: declaration uses `sorry`
+warning: Challenge.lean:137:8: declaration uses `sorry`
+warning: Challenge.lean:146:8: declaration uses `sorry`
+warning: Challenge.lean:154:8: declaration uses `sorry`
+warning: Challenge.lean:163:8: declaration uses `sorry`
+warning: Challenge.lean:167:8: declaration uses `sorry`
+warning: Challenge.lean:170:8: declaration uses `sorry`
+warning: Challenge.lean:174:8: declaration uses `sorry`
+warning: Challenge.lean:178:8: declaration uses `sorry`
+warning: Challenge.lean:183:8: declaration uses `sorry`
+warning: Challenge.lean:187:8: declaration uses `sorry`
+warning: Challenge.lean:190:8: declaration uses `sorry`
+Build completed successfully (8925 jobs).
+
+$ lake env lean audit/Phase1.lean
+@existence : ∀ {m : ℝ},
+  1 < m → ∃ F, IsProfile m F ∧ Phase m F ∧ (∀ (x : ℝ) (v : V), 0 < F x v) ∧ ∀ (x : ℝ), Fluxes m (F x)
+weak_uniqueness : ∃ b,
+  1 < b ∧
+    ∀ m ∈ Set.Ioo 1 b,
+      ∃ F,
+        IsProfile m F ∧
+          Phase m F ∧
+            AxisInvariant F ∧
+              (∀ (G : ℝ → V → ℝ), IsProfile m G → Phase m G → G = F) ∧
+                ∀ (G : ℝ → V → ℝ), IsProfile m G → ∃! s, (fun x v => G (x + s) v) = F
+@compression_gt_one : ∀ {m : ℝ}, 1 < m → 1 < compression m
+sonic_profile : IsProfile 1 fun x => upstreamState 1
+'HardSphereShock.IsProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 63 declarations in Challenge, including generated declarations.
+Axioms apart from the listed theorem placeholders [Quot.sound, Classical.choice, propext]
+Only these 16 theorem bodies use sorryAx
+  HardSphereShock.existence
+  HardSphereShock.weak_uniqueness
+  HardSphereShock.rate_integrable
+  HardSphereShock.rate_normalization
+  HardSphereShock.weighted_bound
+  HardSphereShock.collision_integrable
+  HardSphereShock.observables_integrable
+  HardSphereShock.source_regular
+  HardSphereShock.grazing
+  HardSphereShock.end_parameters_pos
+  HardSphereShock.maxwellian_weighted
+  HardSphereShock.maxwellian_equilibrium
+  HardSphereShock.end_state_fluxes
+  HardSphereShock.gain_normalization
+  HardSphereShock.compression_gt_one
+  HardSphereShock.sonic_profile
+Phase 1 audit passed. No local axioms or placeholders in definitions or types.

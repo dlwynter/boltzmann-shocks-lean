@@ -1,0 +1,408 @@
+Shock.hasDeriv_collision : ∀ (g h : Shock.Y),
+  HasDerivAt (fun t => (Shock.collisionForm (g + t • h)) (g + t • h))
+    ((Shock.linearSource g) h - (Shock.binaryLoss h) g) 0
+@Shock.Damping.solve : ∀ {r : ℝ → HardSpheres.V → ℝ} {c L : ℝ}, Shock.Damping r c L → ∃ T, Shock.Solves r T
+@Shock.Fredholm.compact_minimum : ∀ {K : Set Shock.Fredholm.Velocity},
+  IsCompact K →
+    ∀ {g : Shock.Fredholm.Velocity},
+      g ∈ K →
+        ∀ {v : HardSpheres.V},
+          (Shock.Fredholm.coord v) g < 0 →
+            ∃ f ∈ K,
+              ∃ w,
+                (Shock.Fredholm.coord w) f < 0 ∧
+                  ∀ u ∈ K, ∀ (z : HardSpheres.V), (Shock.Fredholm.coord w) f ≤ (Shock.Fredholm.coord z) u
+Shock.Fredholm.lossField_apply : ∀ (f g : Shock.Fredholm.Velocity) (v : HardSpheres.V),
+  Shock.Fredholm.source ((Shock.Fredholm.lossField f) g) v =
+    HardSpheres.frequency8 (Shock.Fredholm.physical f) v * Shock.Fredholm.physical g v
+Shock.Fredholm.invariant_polynomial : ∀ (g : HardSpheres.V → ℝ),
+  Continuous g → Shock.Fredholm.Invariant g → ∃ p, ∀ (v : HardSpheres.V), g v = Shock.Fredholm.polynomial p v
+Shock.Fredholm.Gas.lift_apply : ∀ (m : Shock.Fredholm.Gas) (p : Shock.Fredholm.Moments),
+  Shock.Fredholm.moments (m.liftMoments p) = p
+Shock.Fredholm.flux_apply : ∀ (h : Shock.Fredholm.Velocity),
+  Shock.Fredholm.flux h =
+    (∫ (v : HardSpheres.V), 1 * (HardSpheres.axial v * Shock.Fredholm.physical h v),
+      ∫ (v : HardSpheres.V), HardSpheres.axial v * (HardSpheres.axial v * Shock.Fredholm.physical h v),
+      ∫ (v : HardSpheres.V), ‖v‖ ^ 2 * (HardSpheres.axial v * Shock.Fredholm.physical h v),
+      ∫ (v : HardSpheres.V), v.ofLp 0 * (HardSpheres.axial v * Shock.Fredholm.physical h v),
+      ∫ (v : HardSpheres.V), v.ofLp 1 * (HardSpheres.axial v * Shock.Fredholm.physical h v))
+Shock.Fredholm.Gas.kernel_dimension : ∀ (m : Shock.Fredholm.Gas), Module.finrank ℝ ↥(↑(Shock.Fredholm.L m.M)).ker = 5
+Shock.Fredholm.Gas.corrected_liouville : ∀ (m : Shock.Fredholm.Gas) (b : Shock.Fredholm.Lifting),
+  (∀ (p : Shock.Fredholm.Moments), Shock.Fredholm.moments (b p) = p) →
+    ∀ (h : Shock.Fredholm.BVelocity),
+      Shock.Fredholm.Entire Shock.Fredholm.transport (Shock.Fredholm.coefficient b m.M) h ↔
+        ∃ p, Shock.Fredholm.flux (m.tangent p) = 0 ∧ ∀ (x : ℝ), h x = m.tangent p
+Shock.Fredholm.Gas.advected_modes : ∀ (m : Shock.Fredholm.Gas) (z a b : ℝ),
+  Shock.Fredholm.flux (m.mode (-5 * m.T * z, 0, z, a, b)) =
+    m.u • Shock.Fredholm.momentsY (m.mode (-5 * m.T * z, 0, z, a, b))
+Shock.Fredholm.full_line_fredholm : ∀ (m : ℝ) (hm : 1 < m) (b : Shock.Fredholm.Lifting),
+  (∀ (p : Shock.Fredholm.Moments), Shock.Fredholm.moments (b p) = p) →
+    ∀ (F : Shock.Fredholm.BVelocity),
+      Shock.Fredholm.Admissible F (Shock.Fredholm.upstream m).M (Shock.Fredholm.downstream m ⋯).M →
+        (Shock.Fredholm.kinetic (Shock.Fredholm.shockField b F)).IsFredholm
+Shock.Fredholm.physical_index : ∀ (b : Shock.Fredholm.Lifting),
+  (∀ (q : Shock.Fredholm.Moments), Shock.Fredholm.moments (b q) = q) →
+    ∀ (m : ℝ) (hm : 1 < m) (F : Shock.Fredholm.BVelocity),
+      Shock.Fredholm.Admissible F (Shock.Fredholm.upstream m).M (Shock.Fredholm.downstream m ⋯).M →
+        (Shock.Fredholm.kinetic (Shock.Fredholm.shockField b F)).IsFredholm ∧
+          (↑(Shock.Fredholm.kinetic (Shock.Fredholm.shockField b F))).index = 1 ∧
+            (Shock.Fredholm.boundedOperator (Shock.Fredholm.shockField b F)).IsFredholm ∧
+              (↑(Shock.Fredholm.boundedOperator (Shock.Fredholm.shockField b F))).index = 1 ∧
+                ((Shock.Fredholm.kinetic (Shock.Fredholm.shockField b F)).prod Shock.Fredholm.phaseOnGraph).IsFredholm ∧
+                  (↑((Shock.Fredholm.kinetic (Shock.Fredholm.shockField b F)).prod Shock.Fredholm.phaseOnGraph)).index =
+                      0 ∧
+                    ((Shock.Fredholm.boundedOperator (Shock.Fredholm.shockField b F)).prod
+                          Shock.Fredholm.phase).IsFredholm ∧
+                      (↑((Shock.Fredholm.boundedOperator (Shock.Fredholm.shockField b F)).prod
+                              Shock.Fredholm.phase)).index =
+                        0
+Shock.Fredholm.Phi_index : ∀ (b : Shock.Fredholm.Lifting),
+  (∀ (p : Shock.Fredholm.Moments), Shock.Fredholm.moments (b p) = p) →
+    ∀ {z : Shock.Fredholm.State},
+      1 < z.1 → Shock.Fredholm.physicalZero z → Shock.Fredholm.Continuation.IndexOne (Shock.Fredholm.Phi b) z
+Shock.Fredholm.signed_start : ∀ (b : Shock.Fredholm.Lifting),
+  (∀ (q : Shock.Fredholm.Moments), Shock.Fredholm.moments (b q) = q) →
+    ∃ A,
+      0 < A ∧
+        ∀ᶠ (m : ℝ) in Shock.Fredholm.weakMach,
+          ∃ h,
+            ‖Shock.Fredholm.position h‖ ≤ A * (m - 1) ^ 2 ∧
+              Shock.Fredholm.signedShock m (Shock.Fredholm.weakReference b m + (Shock.Fredholm.position h).toBCF) ∧
+                Shock.Fredholm.graphRegular b (Shock.Fredholm.weakReference b m + (Shock.Fredholm.position h).toBCF) ∧
+                  Shock.Fredholm.boundedRegular b (Shock.Fredholm.weakReference b m + (Shock.Fredholm.position h).toBCF)
+Shock.Fredholm.reference_index : ∀ (b : Shock.Fredholm.Lifting),
+  (∀ (q : Shock.Fredholm.Moments), Shock.Fredholm.moments (b q) = q) →
+    ∀ᶠ (m : ℝ) in Shock.Fredholm.weakMach,
+      0 < Shock.Fredholm.slowRate b m ∧
+        (↑(Shock.Fredholm.referenceLine b m)).index = 1 ∧
+          ((Shock.Fredholm.boundedOperator (Shock.Fredholm.shockField b (Shock.Fredholm.weakReference b m))).prod
+              Shock.Fredholm.phase).IsInvertible
+Shock.Fredholm.shifted_inverse : ∀ (b : Shock.Fredholm.Lifting),
+  (∀ (q : Shock.Fredholm.Moments), Shock.Fredholm.moments (b q) = q) → (Shock.Fredholm.shiftedLine b).IsInvertible
+Shock.Fredholm.transverse_inverse : ∀ (b : Shock.Fredholm.Lifting),
+  (∀ (q : Shock.Fredholm.Moments), Shock.Fredholm.moments (b q) = q) →
+    ∀ (g : Shock.Fredholm.KineticPath),
+      Shock.Fredholm.TransverseSource b g → ∃! h, Shock.Fredholm.TransversePath b h ∧ (Shock.Fredholm.sonicLine b) h = g
+Shock.Fredholm.fixed_neighborhood_unique : ∃ r > 0,
+  ∀ (m : ℝ) (F G : Shock.Fredholm.BVelocity),
+    Shock.Fredholm.signedShock m F →
+      Shock.Fredholm.signedShock m G →
+        ‖F - Shock.Fredholm.fixed Shock.Fredholm.sonic.M‖ ≤ r →
+          ‖G - Shock.Fredholm.fixed Shock.Fredholm.sonic.M‖ ≤ r → F = G
+Shock.Fredholm.exhaustive_weak : Shock.Fredholm.SonicLimit →
+  ∀ (b : Shock.Fredholm.Lifting),
+    (∀ (q : Shock.Fredholm.Moments), Shock.Fredholm.moments (b q) = q) →
+      ∀ᶠ (m : ℝ) in Shock.Fredholm.weakMach,
+        ∃ F,
+          Shock.Fredholm.shock m F ∧
+            Shock.Fredholm.graphRegular b F ∧
+              Shock.Fredholm.boundedRegular b F ∧ ∀ (G : Shock.Fredholm.BVelocity), Shock.Fredholm.shock m G → G = F
+Shock.Fredholm.Phi_zero : ∀ (b : Shock.Fredholm.Lifting),
+  (∀ (p : Shock.Fredholm.Moments), Shock.Fredholm.moments (b p) = p) →
+    ∀ {z : Shock.Fredholm.State},
+      1 < z.1 → (Shock.Fredholm.Phi b z = 0 ↔ Shock.Fredholm.signedShock z.1 (Shock.Fredholm.reconstruct z))
+Shock.columns_exist : ∃ B, ∀ (j : Fin 5), ContDiff ℝ ∞ (Shock.phys (B.col j)) ∧ HasCompactSupport (Shock.phys (B.col j))
+@Shock.DetailedBalance.log_form : ∀ {g : Shock.Y},
+  Shock.DetailedBalance (Shock.phys g) →
+    (∀ (v : HardSpheres.V), 0 < Shock.phys g v) →
+      ∃ a b, ∃ c < 0, ∀ (v : HardSpheres.V), Real.log (Shock.phys g v) = a + inner ℝ b v + c * ‖v‖ ^ 2
+@Shock.Fluxes.equilibrium : ∀ {g : Shock.Y} {m : ℝ},
+  Shock.Fluxes m g →
+    (∀ (v : HardSpheres.V), 0 ≤ Shock.phys g v) →
+      Shock.DetailedBalance (Shock.phys g) → g = Shock.left m ∨ g = Shock.right m
+Shock.Taper.pair_bound : ∀ (v w : HardSpheres.V),
+  2 * Shock.birth Shock.taper v w + ‖v - w‖ ^ 4 / 2048 ≤
+    ‖v - w‖ * (Shock.taper v + Shock.taper w) +
+      Shock.Taper.errorCoeff * (HardSpheres.axial v ^ 2 * ‖w‖ ^ 2 + HardSpheres.axial w ^ 2 * ‖v‖ ^ 2)
+@Shock.Profile.taper_derivative : ∀ {m : ℝ} {F : Shock.Path},
+  Shock.Profile m F →
+    ∀ (x : ℝ),
+      ∃ d,
+        HasDerivAt (fun y => Shock.flux Shock.taper (F y)) d x ∧
+          d + Shock.relFourth (F x) / 4096 ≤ Shock.Taper.errorCoeff * (Shock.pressure m * Shock.moment 2 (F x))
+@Shock.Profile.first_of_bulk_three : ∀ {F : Shock.Path} {R m : ℝ},
+  Shock.Profile m F →
+    (∀ (x : ℝ), Shock.density (F x) ≤ R) → ∀ (x : ℝ), Shock.moment 1 (F x) ≤ Shock.bulk 3 (F x) + R + 192 * R ^ 2
+@Shock.Profile.recover_fourth : ∀ {F : Shock.Path} {m B R C : ℝ},
+  Shock.Profile m F →
+    (∀ (x : ℝ), Shock.density (F x) ≤ R) →
+      (∀ (x : ℝ), Shock.moment 1 (F x) ≤ B) →
+        (∀ (x : ℝ), Shock.bulk 3 (F x) ≤ C) → ∀ (x : ℝ), Shock.moment 4 (F x) ≤ 1024 * C + 2 * (4 * B) ^ 4 * R
+Shock.short_intervals : ∀ (B : ℝ),
+  1 ≤ B →
+    ∀ {ε : ℝ},
+      0 < ε →
+        ∃ C,
+          0 < C ∧
+            ∀ {m : ℝ} {F : Shock.Path},
+              Shock.Profile m F →
+                Shock.SlabBudget m B → ∀ {a b : ℝ}, a ≤ b → ∫ (x : ℝ) in a..b, Shock.density (F x) ≤ ε + (b - a) * C
+@Shock.uniform_normal_flux : ∀ {B : ℝ},
+  1 ≤ B →
+    ∃ A,
+      0 < A ∧ ∀ {m : ℝ} {F : Shock.Path}, Shock.Profile m F → Shock.SlabBudget m B → ∀ (x : ℝ), Shock.bulk 0 (F x) ≤ A
+@Shock.uniform_density : ∀ {B : ℝ},
+  1 ≤ B →
+    ∃ R,
+      0 < R ∧ ∀ {m : ℝ} {F : Shock.Path}, Shock.Profile m F → Shock.SlabBudget m B → ∀ (x : ℝ), Shock.density (F x) ≤ R
+Shock.no_cold_concentration : ∀ (M : ℝ), Shock.NoColdConcentration M
+Shock.uniform_moments : ∀ (M : ℝ), Shock.UniformMoments M
+Shock.frequency_bounds : ∀ (M : ℝ), Shock.FrequencyBounds M
+Shock.isCompact_phased_profiles : ∀ (M : ℝ), IsCompact (Shock.phasedProfiles M)
+Shock.sonic_limit : ∀ (M : ℝ), Shock.SonicLimit M
+Shock.Assembly.slab_compact : Shock.Fredholm.SlabCompact
+Shock.Assembly.sonic_limit_full : Shock.Fredholm.SonicLimit
+@HardSphereShock.profile_iff : ∀ {m : ℝ} {F : ℝ → HardSphereShock.V → ℝ},
+  HardSphereShock.IsProfile m F ↔
+    ∃ d, Shock.Profile m (Shock.reconstruct m d) ∧ HardSphereShock.physicalPath (Shock.reconstruct m d) = F
+HardSphereShock.profile_estimates : ∀ (M : ℝ),
+  ∃ c C,
+    0 < c ∧
+      0 < C ∧
+        ∀ m ∈ Set.Icc 1 M,
+          ∀ (F : ℝ → HardSphereShock.V → ℝ),
+            HardSphereShock.IsProfile m F →
+              ∀ (x : ℝ),
+                HardSphereShock.density (F x) ∈ Set.Icc (5 / 8) C ∧
+                  ∫ (v : HardSphereShock.V), ‖v‖ * F x v ≤ C ∧
+                    ∫ (v : HardSphereShock.V), ‖v‖ ^ 4 * F x v ≤ C ∧
+                      ∀ (v : HardSphereShock.V),
+                        HardSphereShock.frequency (F x) v ∈
+                          Set.Icc (c * √(HardSphereShock.E v)) (C * √(HardSphereShock.E v))
+@HardSphereShock.compression_gt_one : ∀ {m : ℝ}, 1 < m → 1 < HardSphereShock.compression m
+HardSphereShock.sonic_profile : HardSphereShock.IsProfile 1 fun x => HardSphereShock.upstreamState 1
+Shock.Fredholm.global_existence : Shock.Fredholm.DeviationCompact →
+  Shock.Fredholm.SonicLimit →
+    ∀ {n : ℝ}, 1 < n → ∃ F, Shock.Fredholm.shock n F ∧ ∀ (x : ℝ), Shock.Fredholm.StrictlyPositive (F x)
+@Shock.strong_shock : ∀ {m : ℝ},
+  1 < m →
+    ∃ F,
+      Shock.Profile m F ∧
+        Shock.Phase m F ∧ (∀ (x : ℝ) (v : HardSpheres.V), 0 < Shock.phys (F x) v) ∧ ∀ (x : ℝ), Shock.Fluxes m (F x)
+Shock.weak_profile_uniqueness : ∃ b,
+  1 < b ∧
+    ∀ m ∈ Set.Ioo 1 b,
+      ∃ F,
+        Shock.Profile m F ∧
+          Shock.Phase m F ∧
+            (∀ (G : Shock.Path), Shock.Profile m G → Shock.Phase m G → G = F) ∧
+              ∀ (G : Shock.Path), Shock.Profile m G → ∃! s, Shock.translate G s = F
+HardSphereShock.IsProfile.isometry : ∀ (R : HardSphereShock.V ≃ₗᵢ[ℝ] HardSphereShock.V) {m : ℝ}
+  {F : ℝ → HardSphereShock.V → ℝ},
+  HardSphereShock.IsProfile m F →
+    R (HardSphereShock.axis 1) = HardSphereShock.axis 1 → HardSphereShock.IsProfile m fun x v => F x (R v)
+@HardSphereShock.existence : ∀ {m : ℝ},
+  1 < m →
+    ∃ F,
+      HardSphereShock.IsProfile m F ∧
+        HardSphereShock.Phase m F ∧
+          (∀ (x : ℝ) (v : HardSphereShock.V), 0 < F x v) ∧ ∀ (x : ℝ), HardSphereShock.Fluxes m (F x)
+HardSphereShock.weak_uniqueness : ∃ b,
+  1 < b ∧
+    ∀ m ∈ Set.Ioo 1 b,
+      ∃ F,
+        HardSphereShock.IsProfile m F ∧
+          HardSphereShock.Phase m F ∧
+            HardSphereShock.AxisInvariant F ∧
+              (∀ (G : ℝ → HardSphereShock.V → ℝ), HardSphereShock.IsProfile m G → HardSphereShock.Phase m G → G = F) ∧
+                ∀ (G : ℝ → HardSphereShock.V → ℝ), HardSphereShock.IsProfile m G → ∃! s, (fun x v => G (x + s) v) = F
+Shock.Fredholm.Localization.endControl : ∀ (b : Shock.Fredholm.Lifting),
+  (∀ (p : Shock.Fredholm.Moments), Shock.Fredholm.moments (b p) = p) →
+    ∀ (M : ℝ),
+      1 < M →
+        ∃ C > 0,
+          ∀ m ∈ Set.Ioc 1 M,
+            ∀ f ∈ {(Shock.Fredholm.upstream m).M, (Shock.Fredholm.rightGas m).M},
+              ∀ (z : Shock.Fredholm.KineticDomain),
+                ‖Shock.Fredholm.position z‖ ≤ C / (m - 1) * ‖(Shock.Fredholm.Localization.endLine b f) z‖
+@Shock.Fredholm.Localization.uniformEntry : ∀ {η M : ℝ},
+  0 < η → 1 < M → ∃ A > 0, ∃ D > 0, ∀ m ∈ Set.Ioc 1 M, Shock.Fredholm.Localization.Entry η A D m
+@Shock.Fredholm.Localization.windowGraph : ∀ {Y : Type u_1} [inst : NormedAddCommGroup Y] [inst_1 : NormedSpace ℝ Y]
+  {k s : ℝ} {l r : Y} (a : Y →L[ℝ] Y),
+  0 < k →
+    ∀ (X : ℝ) (F G : BoundedContinuousFunction ℝ Y),
+      Filter.Tendsto (⇑F) Filter.atBot (nhds l) →
+        Filter.Tendsto (⇑F) Filter.atTop (nhds r) →
+          s = -1 ∧ l = 0 ∨ s = 1 ∧ r = 0 →
+            Filter.Tendsto (⇑G) Filter.atBot (nhds 0) →
+              Filter.Tendsto (⇑G) Filter.atTop (nhds 0) →
+                (∀ (x : ℝ), HasDerivAt (fun t => a (F t)) (G x) x) →
+                  ∃ h,
+                    (∀ (x : ℝ), ((Shock.Fredholm.val a) h) x = Shock.Fredholm.Localization.window k s X x • F x) ∧
+                      ∀ (x : ℝ),
+                        ((Shock.Fredholm.grad a) h) x =
+                          Shock.Fredholm.Localization.window k s X x • G x +
+                            Shock.Fredholm.Localization.driftWeight k s X x • a (((Shock.Fredholm.val a) h) x)
+Shock.Fredholm.Localization.shockResidual : ∀ (b : Shock.Fredholm.Lifting) {m s k : ℝ},
+  1 < m →
+    ∀ {F : Shock.Fredholm.BVelocity},
+      Shock.Fredholm.shock m F →
+        ∀ {f : Shock.Fredholm.Velocity},
+          Shock.Fredholm.Localization.Facing m s f →
+            0 < k →
+              ∀ (X : ℝ),
+                ∃ z,
+                  (∀ (x : ℝ),
+                      ‖(Shock.Fredholm.position z) x‖ = Shock.Fredholm.Localization.window k s X x * ‖F x - f‖) ∧
+                    ∀ (x : ℝ),
+                      ‖((Shock.Fredholm.Localization.endLine b f) z) x‖ ≤
+                        (Shock.Fredholm.Localization.quadCost * ‖F x - f‖ + k) * ‖(Shock.Fredholm.position z) x‖
+@Shock.exponential_localization : ∀ {M : ℝ},
+  1 < M →
+    ∃ C > 0,
+      ∃ δ > 0,
+        ∀ m ∈ Set.Ioc 1 M,
+          ∀ (F : Shock.Path),
+            Shock.Profile m F →
+              Shock.Phase m F →
+                ∀ (x : ℝ),
+                  (x ≤ 0 → ‖F x - Shock.left m‖ ≤ C * (m - 1) * Real.exp (-(δ * (m - 1) * |x|))) ∧
+                    (0 ≤ x → ‖F x - Shock.right m‖ ≤ C * (m - 1) * Real.exp (-(δ * (m - 1) * |x|)))
+@SpatialRegularity.split : ∀ {X : Type u_1} {Y : Type u_2} {Z : Type u_3} [inst : NormedAddCommGroup X]
+  [inst_1 : NormedSpace ℝ X] [inst_2 : NormedAddCommGroup Y] [inst_3 : NormedSpace ℝ Y] [inst_4 : NormedAddCommGroup Z]
+  [inst_5 : NormedSpace ℝ Z] (B : X →L[ℝ] Y) (A : X →L[ℝ] Z),
+  B.IsFredholm → Function.Injective ⇑A → ∃ H K, ∀ (v : X), H (B v) + K (A v) = v
+@SpatialRegularity.smooth_shift : ∀ {X : Type u_1} {Y : Type u_2} [inst : NormedAddCommGroup X]
+  [inst_1 : NormedSpace ℝ X] [inst_2 : NormedAddCommGroup Y] [inst_3 : NormedSpace ℝ Y] [CompleteSpace X]
+  (B A : X →L[ℝ] Y) (D : Y →L[ℝ] Y),
+  B.IsFredholm →
+    Function.Injective ⇑A →
+      ∀ (Q : X →L[ℝ] X →L[ℝ] Y) (P : X → Y),
+        ContDiff ℝ ∞ P →
+          ∀ (u : ℝ → X),
+            Continuous u →
+              u 0 = 0 →
+                (∀ (t : ℝ), B (u t) = (Q (u t)) (u t) + D (A (u t))) →
+                  (∀ (t : ℝ), HasDerivAt (⇑A ∘ u) (P (u t)) t) → ContDiffAt ℝ ∞ u 0
+@SpatialRegularity.spatial_regularity : ∀ {M : ℝ},
+  1 < M →
+    ∃ δ > 0,
+      ∀ m ∈ Set.Ioc 1 M,
+        ∀ (F : Shock.Path), Shock.Profile m F → Shock.Phase m F → SpatialRegularity.SmoothDecay (δ * (m - 1)) ⇑F
+@HardSphereShock.exponential_localization : ∀ {M : ℝ},
+  1 < M →
+    ∃ C > 0,
+      ∃ δ > 0,
+        ∀ m ∈ Set.Ioc 1 M,
+          ∀ (F : ℝ → HardSphereShock.V → ℝ),
+            HardSphereShock.IsProfile m F →
+              HardSphereShock.Phase m F →
+                ∀ (x : ℝ) (v : HardSphereShock.V),
+                  (x ≤ 0 →
+                      HardSphereShock.W v * |F x v - HardSphereShock.upstreamState m v| ≤
+                        C * (m - 1) * Real.exp (-(δ * (m - 1) * |x|))) ∧
+                    (0 ≤ x →
+                      HardSphereShock.W v * |F x v - HardSphereShock.downstreamState m v| ≤
+                        C * (m - 1) * Real.exp (-(δ * (m - 1) * |x|)))
+@HardSphereShock.classical_solution : ∀ {M : ℝ},
+  1 < M →
+    ∀ m ∈ Set.Ioc 1 M,
+      ∀ (F : ℝ → HardSphereShock.V → ℝ),
+        HardSphereShock.IsProfile m F →
+          HardSphereShock.Phase m F →
+            (∀ (v : HardSphereShock.V), ContDiff ℝ ∞ fun x => F x v) ∧
+              ∀ (x : ℝ) (v : HardSphereShock.V),
+                HardSphereShock.axial v * deriv (fun y => F y v) x = HardSphereShock.Q (F x) v
+@HardSphereShock.derivative_decay : ∀ {M : ℝ},
+  1 < M →
+    ∃ δ > 0,
+      ∀ m ∈ Set.Ioc 1 M,
+        ∀ (F : ℝ → HardSphereShock.V → ℝ),
+          HardSphereShock.IsProfile m F →
+            HardSphereShock.Phase m F →
+              ∀ (n : ℕ),
+                1 ≤ n →
+                  ∃ C > 0,
+                    ∀ (x : ℝ) (v : HardSphereShock.V),
+                      HardSphereShock.W v * |iteratedDeriv n (fun y => F y v) x| ≤ C * Real.exp (-(δ * (m - 1) * |x|))
+@Shock.Fredholm.Gevrey.normalized_graph : ∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X]
+  (T : X →L[ℝ] X) {ε k : ℝ},
+  0 < ε →
+    0 < k →
+      ∀ {F : ℝ → X},
+        SpatialRegularity.SmoothDecay k F →
+          ∀ {n : ℕ}, 0 < n → ∃ z, ∀ (x : ℝ), ((Shock.Fredholm.val T) z) x = Shock.Fredholm.Gevrey.u ε F n x
+Shock.Fredholm.Gevrey.differentiated : ∀ (b : Shock.Fredholm.Lifting) {ε m : ℝ},
+  0 < ε →
+    ∀ {F : Shock.Fredholm.BVelocity},
+      Shock.Fredholm.shock m F →
+        ContDiff ℝ ∞ ⇑F →
+          ∀ {n : ℕ},
+            0 < n →
+              ∀ {z : Shock.Fredholm.KineticDomain},
+                (∀ (x : ℝ), (Shock.Fredholm.position z) x = Shock.Fredholm.Gevrey.u ε (⇑F) n x) →
+                  ∀ (x : ℝ),
+                    ((Shock.Fredholm.kinetic (Shock.Fredholm.shockField b F)) z) x =
+                      ε • Shock.Fredholm.Gevrey.remQ ε (⇑F) n x
+@Shock.Fredholm.Gevrey.quadratic : ∀ {ε w : ℝ},
+  0 < ε →
+    0 ≤ w →
+      w ≤ 1 →
+        ∀ {F : ℝ → Shock.Fredholm.Velocity},
+          ContDiff ℝ ∞ F →
+            ∀ {n : ℕ} {x : ℝ} {D : ℕ → ℝ},
+              (∀ (j : ℕ), 0 < j → j < n → ‖Shock.Fredholm.Gevrey.u ε F j x‖ ≤ D j * w) →
+                ‖Shock.Fredholm.Gevrey.remQ ε F n x‖ ≤
+                  ‖Shock.Fredholm.Gevrey.q‖ * Shock.Fredholm.Gevrey.quadraticSum D n * w
+Shock.Fredholm.Gevrey.weighted_end : ∀ (b : Shock.Fredholm.Lifting),
+  (∀ (p : Shock.Fredholm.Moments), Shock.Fredholm.moments (b p) = p) →
+    ∀ {M : ℝ},
+      1 < M →
+        ∃ δ > 0,
+          ∃ H > 0,
+            ∀ m ∈ Set.Ioc 1 M,
+              ∀ (F : Shock.Fredholm.BVelocity),
+                Shock.Fredholm.shock m F →
+                  ∀ (z : Shock.Fredholm.KineticDomain) (U : ℝ),
+                    0 ≤ U →
+                      (∀ (x : ℝ),
+                          ‖((Shock.Fredholm.kinetic (Shock.Fredholm.shockField b F)) z) x‖ ≤
+                            (m - 1) * U * Real.exp (-(δ * (m - 1) * |x|))) →
+                        ∀ (X : ℝ),
+                          ‖(Shock.Fredholm.position z) X‖ ≤
+                            H * (‖Shock.Fredholm.position z‖ + U) * Real.exp (-(δ * (m - 1) * |X|))
+@Shock.Fredholm.Gevrey.factorial_majorant : ∀ {d T Q : ℝ},
+  0 < d →
+    0 < T →
+      ∃ C > 0,
+        ∃ A > 0,
+          ∃ D,
+            D 0 = d ∧
+              (∀ (n : ℕ), 0 ≤ D n) ∧
+                (∀ (n : ℕ), T * (D n + Q * Shock.Fredholm.Gevrey.quadraticSum D (n + 1)) ≤ D (n + 1)) ∧
+                  ∀ (n : ℕ), 0 < n → D n ≤ C * A ^ n
+Shock.Fredholm.Gevrey.fixed_recovery : ∀ (b : Shock.Fredholm.Lifting),
+  (∀ (p : Shock.Fredholm.Moments), Shock.Fredholm.moments (b p) = p) →
+    ∀ {m : ℝ},
+      1 < m →
+        ∀ {F : Shock.Fredholm.BVelocity},
+          Shock.Fredholm.shock m F → ContDiff ℝ ∞ ⇑F → ∃ d₀ > 0, ∃ K > 0, Shock.Fredholm.Gevrey.Recovers b m F d₀ K
+@Shock.Fredholm.Gevrey.fixed_bounds : ∀ {m : ℝ},
+  1 < m →
+    ∀ {F : Shock.Fredholm.BVelocity},
+      Shock.Fredholm.shock m F → ContDiff ℝ ∞ ⇑F ∧ ∃ C > 0, ∃ A > 0, ∃ δ > 0, Shock.Fredholm.Gevrey.Bounds (⇑F) m C A δ
+@Shock.Fredholm.Gevrey.taylor_series : ∀ {X : Type u_1} [inst : NormedAddCommGroup X] [inst_1 : NormedSpace ℝ X]
+  [CompleteSpace X] {f : ℝ → X} {C A : ℝ},
+  ContDiff ℝ ∞ f →
+    0 < C →
+      0 < A →
+        (∀ (n : ℕ), 0 < n → ∀ (x : ℝ), ‖iteratedDeriv n f x‖ ≤ C * ↑n.factorial * A ^ n) →
+          ∀ (x₀ x : ℝ),
+            A * |x - x₀| < 1 → HasSum (fun n => ((↑n.factorial)⁻¹ * (x - x₀) ^ n) • iteratedDeriv n f x₀) (f x)
+@Shock.Fredholm.Gevrey.analytic_curve : ∀ {m : ℝ},
+  1 < m → ∀ {F : Shock.Fredholm.BVelocity}, Shock.Fredholm.shock m F → AnalyticOnNhd ℝ (⇑F) Set.univ
+@HardSphereShock.analytic_profile : ∀ {m : ℝ},
+  1 < m →
+    ∀ (F : ℝ → HardSphereShock.V → ℝ),
+      HardSphereShock.IsProfile m F →
+        HardSphereShock.Phase m F → ∀ (v : HardSphereShock.V), AnalyticOnNhd ℝ (fun x => F x v) Set.univ
+'HardSphereShock.existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardSphereShock.weak_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardSphereShock.exponential_localization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardSphereShock.classical_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardSphereShock.derivative_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardSphereShock.analytic_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+Shock has 4663 declarations in 292 modules. Transitive axioms [Quot.sound, Classical.choice, propext].
+HardSpheres has 390 declarations in 30 modules. Transitive axioms [Quot.sound, Classical.choice, propext].
+OAI has 3675 declarations in 96 modules. Transitive axioms [Quot.sound, Classical.choice, propext].
+The analytic-only solution imports no translated phase or uniform recovery module.

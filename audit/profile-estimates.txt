@@ -1,0 +1,41 @@
+Shock.Taper.pair_bound : ∀ (v w : HardSpheres.V),
+  2 * Shock.birth Shock.taper v w + ‖v - w‖ ^ 4 / 2048 ≤
+    ‖v - w‖ * (Shock.taper v + Shock.taper w) +
+      Shock.Taper.errorCoeff * (HardSpheres.axial v ^ 2 * ‖w‖ ^ 2 + HardSpheres.axial w ^ 2 * ‖v‖ ^ 2)
+@Shock.Profile.taper_derivative : ∀ {m : ℝ} {F : Shock.Path},
+  Shock.Profile m F →
+    ∀ (x : ℝ),
+      ∃ d,
+        HasDerivAt (fun y => Shock.flux Shock.taper (F y)) d x ∧
+          d + Shock.relFourth (F x) / 4096 ≤ Shock.Taper.errorCoeff * (Shock.pressure m * Shock.moment 2 (F x))
+@Shock.Profile.first_of_bulk_three : ∀ {F : Shock.Path} {R m : ℝ},
+  Shock.Profile m F →
+    (∀ (x : ℝ), Shock.density (F x) ≤ R) → ∀ (x : ℝ), Shock.moment 1 (F x) ≤ Shock.bulk 3 (F x) + R + 192 * R ^ 2
+@Shock.Profile.recover_fourth : ∀ {F : Shock.Path} {m B R C : ℝ},
+  Shock.Profile m F →
+    (∀ (x : ℝ), Shock.density (F x) ≤ R) →
+      (∀ (x : ℝ), Shock.moment 1 (F x) ≤ B) →
+        (∀ (x : ℝ), Shock.bulk 3 (F x) ≤ C) → ∀ (x : ℝ), Shock.moment 4 (F x) ≤ 1024 * C + 2 * (4 * B) ^ 4 * R
+Shock.short_intervals : ∀ (B : ℝ),
+  1 ≤ B →
+    ∀ {ε : ℝ},
+      0 < ε →
+        ∃ C,
+          0 < C ∧
+            ∀ {m : ℝ} {F : Shock.Path},
+              Shock.Profile m F →
+                Shock.SlabBudget m B → ∀ {a b : ℝ}, a ≤ b → ∫ (x : ℝ) in a..b, Shock.density (F x) ≤ ε + (b - a) * C
+@Shock.uniform_normal_flux : ∀ {B : ℝ},
+  1 ≤ B →
+    ∃ A,
+      0 < A ∧ ∀ {m : ℝ} {F : Shock.Path}, Shock.Profile m F → Shock.SlabBudget m B → ∀ (x : ℝ), Shock.bulk 0 (F x) ≤ A
+@Shock.uniform_density : ∀ {B : ℝ},
+  1 ≤ B →
+    ∃ R,
+      0 < R ∧ ∀ {m : ℝ} {F : Shock.Path}, Shock.Profile m F → Shock.SlabBudget m B → ∀ (x : ℝ), Shock.density (F x) ≤ R
+Shock.no_cold_concentration : ∀ (M : ℝ), Shock.NoColdConcentration M
+Shock.uniform_moments : ∀ (M : ℝ), Shock.UniformMoments M
+Shock.frequency_bounds : ∀ (M : ℝ), Shock.FrequencyBounds M
+Shock has 1597 declarations in 104 modules. Transitive axioms [Quot.sound, Classical.choice, propext].
+HardSpheres has 390 declarations in 30 modules. Transitive axioms [Quot.sound, Classical.choice, propext].
+OAI has 3675 declarations in 96 modules. Transitive axioms [Quot.sound, Classical.choice, propext].

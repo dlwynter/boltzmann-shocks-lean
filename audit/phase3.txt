@@ -1,0 +1,18 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+aa5232b7b625ceda39533a8e9642d5db7524e90e7eb93e3bf1afdb91f3928b8b  Challenge.lean
+
+$ ./verify.sh
+Root covers all library sources. Challenge digest, definitions and all 16 theorem headers match.
+Build completed successfully (9328 jobs).
+Phase 1 audit passed. No local axioms or placeholders in definitions or types.
+'HardSphereShock.existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardSphereShock.weak_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Shock has 4426 declarations in 276 modules. Transitive axioms [Quot.sound, Classical.choice, propext].
+HardSpheres has 390 declarations in 30 modules. Transitive axioms [Quot.sound, Classical.choice, propext].
+OAI has 3675 declarations in 96 modules. Transitive axioms [Quot.sound, Classical.choice, propext].
+Matched 63 elaborated declarations, 31 definition bodies and all 16 targets.
+Negative test rejected axiom as expected. Local axiom InjectedAxiom
+Negative test rejected placeholder as expected. Unexpected transitive axiom sorryAx in InjectedHole
+replaying Shock with --fresh
+Shock passed the fresh kernel replay. All checks passed.

@@ -1,0 +1,17 @@
+Identical theorem type HardSphereShock.weak_uniqueness
+Identical theorem type HardSphereShock.source_regular
+Identical theorem type HardSphereShock.maxwellian_equilibrium
+Identical theorem type HardSphereShock.observables_integrable
+Identical theorem type HardSphereShock.gain_normalization
+Identical theorem type HardSphereShock.collision_integrable
+Identical theorem type HardSphereShock.grazing
+Identical theorem type HardSphereShock.existence
+Identical theorem type HardSphereShock.rate_integrable
+Identical theorem type HardSphereShock.compression_gt_one
+Identical theorem type HardSphereShock.end_state_fluxes
+Identical theorem type HardSphereShock.rate_normalization
+Identical theorem type HardSphereShock.maxwellian_weighted
+Identical theorem type HardSphereShock.sonic_profile
+Identical theorem type HardSphereShock.weighted_bound
+Identical theorem type HardSphereShock.end_parameters_pos
+Matched 63 elaborated declarations, 31 definition bodies and all 16 targets.

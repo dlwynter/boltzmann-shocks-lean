@@ -1,0 +1,2 @@
+replaying Shock with --fresh
+Shock passed the fresh kernel replay. All checks passed.

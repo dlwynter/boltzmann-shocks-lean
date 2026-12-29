@@ -1,0 +1,87 @@
+@existence : ∀ {m : ℝ},
+  1 < m → ∃ F, IsProfile m F ∧ Phase m F ∧ (∀ (x : ℝ) (v : V), 0 < F x v) ∧ ∀ (x : ℝ), Fluxes m (F x)
+weak_uniqueness : ∃ b,
+  1 < b ∧
+    ∀ m ∈ Set.Ioo 1 b,
+      ∃ F,
+        IsProfile m F ∧
+          Phase m F ∧
+            AxisInvariant F ∧
+              (∀ (G : ℝ → V → ℝ), IsProfile m G → Phase m G → G = F) ∧
+                ∀ (G : ℝ → V → ℝ), IsProfile m G → ∃! s, (fun x v => G (x + s) v) = F
+@compression_gt_one : ∀ {m : ℝ}, 1 < m → 1 < compression m
+sonic_profile : IsProfile 1 fun x => upstreamState 1
+@exponential_localization : ∀ {M : ℝ},
+  1 < M →
+    ∃ C > 0,
+      ∃ δ > 0,
+        ∀ m ∈ Set.Ioc 1 M,
+          ∀ (F : ℝ → V → ℝ),
+            IsProfile m F →
+              Phase m F →
+                ∀ (x : ℝ) (v : V),
+                  (x ≤ 0 → W v * |F x v - upstreamState m v| ≤ C * (m - 1) * Real.exp (-(δ * (m - 1) * |x|))) ∧
+                    (0 ≤ x → W v * |F x v - downstreamState m v| ≤ C * (m - 1) * Real.exp (-(δ * (m - 1) * |x|)))
+@classical_solution : ∀ {M : ℝ},
+  1 < M →
+    ∀ m ∈ Set.Ioc 1 M,
+      ∀ (F : ℝ → V → ℝ),
+        IsProfile m F →
+          Phase m F →
+            (∀ (v : V), ContDiff ℝ ∞ fun x => F x v) ∧ ∀ (x : ℝ) (v : V), axial v * deriv (fun y => F y v) x = Q (F x) v
+@derivative_decay : ∀ {M : ℝ},
+  1 < M →
+    ∃ δ > 0,
+      ∀ m ∈ Set.Ioc 1 M,
+        ∀ (F : ℝ → V → ℝ),
+          IsProfile m F →
+            Phase m F →
+              ∀ (n : ℕ),
+                1 ≤ n →
+                  ∃ C > 0,
+                    ∀ (x : ℝ) (v : V), W v * |iteratedDeriv n (fun y => F y v) x| ≤ C * Real.exp (-(δ * (m - 1) * |x|))
+'HardSphereShock.IsProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+contDiff_omega_iff_analyticOnNhd.{u, uE, uF} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {E : Type uE}
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {F : Type uF} [NormedAddCommGroup F] [NormedSpace 𝕜 F] {f : E → F} :
+  ContDiff 𝕜 ω f ↔ AnalyticOnNhd 𝕜 f Set.univ
+@gevrey_decay : ∀ {M : ℝ},
+  1 < M →
+    ∃ C > 0,
+      ∃ A > 0,
+        ∃ δ > 0,
+          ∀ m ∈ Set.Ioc 1 M,
+            ∀ (F : ℝ → V → ℝ),
+              IsProfile m F →
+                Phase m F →
+                  ∀ (n : ℕ),
+                    1 ≤ n →
+                      ∀ (x : ℝ) (v : V),
+                        W v * |iteratedDeriv n (fun y => F y v) x| ≤
+                          C * ↑n.factorial * (A * (m - 1)) ^ n * (m - 1) * Real.exp (-(δ * (m - 1) * |x|))
+@analytic_profile : ∀ {m : ℝ},
+  1 < m → ∀ (F : ℝ → V → ℝ), IsProfile m F → Phase m F → ∀ (v : V), AnalyticOnNhd ℝ (fun x => F x v) Set.univ
+Checked 68 declarations in Challenge, including generated declarations.
+Axioms apart from the listed theorem placeholders [Quot.sound, Classical.choice, propext]
+Only these 21 theorem bodies use sorryAx
+  HardSphereShock.existence
+  HardSphereShock.weak_uniqueness
+  HardSphereShock.rate_integrable
+  HardSphereShock.rate_normalization
+  HardSphereShock.weighted_bound
+  HardSphereShock.collision_integrable
+  HardSphereShock.observables_integrable
+  HardSphereShock.source_regular
+  HardSphereShock.grazing
+  HardSphereShock.end_parameters_pos
+  HardSphereShock.maxwellian_weighted
+  HardSphereShock.maxwellian_equilibrium
+  HardSphereShock.end_state_fluxes
+  HardSphereShock.gain_normalization
+  HardSphereShock.compression_gt_one
+  HardSphereShock.sonic_profile
+  HardSphereShock.exponential_localization
+  HardSphereShock.classical_solution
+  HardSphereShock.derivative_decay
+  HardSphereShock.gevrey_decay
+  HardSphereShock.analytic_profile
+Phase A audit passed. No local axioms or placeholders in definitions or types.

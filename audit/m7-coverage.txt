@@ -1,0 +1,4 @@
+Shock 276
+HardSpheres 30
+OAI 96
+Root covers all library sources. Challenge digest, definitions and all 16 theorem headers match.

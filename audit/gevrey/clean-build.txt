@@ -1,0 +1,764 @@
+✔ [3604/3619] Built OAI.MathematicalPhysics.Boltzmann.Model (2.3s)
+✔ [3606/3619] Built OAI.MathematicalPhysics.Boltzmann.Branching.CompactParameterConvergence (3.0s)
+✔ [3609/3619] Built Shock.Fredholm.Graph (3.6s)
+✔ [3611/3622] Built HardSpheres.Spec (1.8s)
+✔ [3612/3622] Built Shock.Fredholm.Cutoff (1.8s)
+✔ [3613/3624] Built OAI.MathematicalPhysics.Boltzmann.Branching.SupportedTensorConvergence (2.3s)
+✔ [3615/3624] Built HardSpheres.Geometry (2.4s)
+✔ [3618/3661] Built Shock.Weighted (1.7s)
+⚠ [3655/3665] Built Shock.Fredholm.Maximum (1.8s)
+warning: Shock/Fredholm/Maximum.lean:23:38: Variable name `hB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3656/3673] Built HardSpheres.Moments (1.9s)
+✔ [3670/3692] Built Shock.Fredholm.Flight (2.2s)
+✔ [3671/3692] Built OAI.MathematicalPhysics.Boltzmann.Collision.AngularPairTests (2.8s)
+✔ [3673/3692] Built Shock.Fredholm.Windows (3.1s)
+✔ [3674/3692] Built Shock.Fredholm.FiniteMesh (1.9s)
+✔ [3675/3694] Built OAI.MathematicalPhysics.Boltzmann.Branching.LossIntegrability (2.6s)
+⚠ [3677/3694] Built Shock.Fredholm.CompactParametrix (2.5s)
+warning: Shock/Fredholm/CompactParametrix.lean:52:38: Try `simp at hx` instead of `simpa using hx`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Shock/Fredholm/CompactParametrix.lean:82:2: Try `simp at hnorm` instead of `simpa using hnorm`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Shock/Fredholm/CompactParametrix.lean:89:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Shock/Fredholm/CompactParametrix.lean:91:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Shock/Fredholm/CompactParametrix.lean:86:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.isClosed_range_of_compact_left_parametrix`:
+  [CompleteSpace F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Shock/Fredholm/CompactParametrix.lean:114:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Shock/Fredholm/CompactParametrix.lean:111:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.finiteDimensional_coker_of_compact_right_parametrix`:
+  [CompleteSpace E]
+  [CompleteSpace F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] [CompleteSpace F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Shock/Fredholm/CompactParametrix.lean:143:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Shock/Fredholm/CompactParametrix.lean:145:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3678/3694] Built HardSpheres.Normalization (2.6s)
+✔ [3679/3694] Built OAI.MathematicalPhysics.Boltzmann.Collision.AxialFlow (2.9s)
+⚠ [3680/3696] Built Shock.Fredholm.Tails (3.0s)
+warning: Shock/Fredholm/Tails.lean:37:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.fredholm_tail`:
+  [CompleteSpace Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3681/3696] Built Shock.Fredholm.Gluing (3.3s)
+✔ [3683/3696] Built HardSpheres.CollisionBounds (2.0s)
+✔ [3684/3697] Built OAI.MathematicalPhysics.Boltzmann.Branching.PublishedInputs (2.4s)
+✔ [3685/3697] Built Shock.Fredholm.Obstruction (2.9s)
+✔ [3686/3700] Built HardSpheres.Direct (2.4s)
+✔ [3687/3720] Built OAI.MathematicalPhysics.Boltzmann.Collision.SphereAntipodal (1.0s)
+✔ [3707/3720] Built Shock.Fredholm.Velocity (2.8s)
+✔ [3708/3720] Built Shock.Fredholm.FullLine (5.3s)
+✔ [3709/3721] Built Shock.Fredholm.Frequency (3.9s)
+⚠ [3710/3723] Built Shock.Fredholm.LocalLimit (5.5s)
+warning: Shock/Fredholm/LocalLimit.lean:37:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.converge_by_approximation`:
+  [NormedSpace ℝ Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3712/3724] Built OAI.MathematicalPhysics.Boltzmann.Branching.ReferenceCollisionGeometry (9.3s)
+⚠ [3714/3726] Built Shock.Fredholm.Streaming (3.5s)
+warning: Shock/Fredholm/Streaming.lean:117:68: Variable name `t` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _t
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3717/3726] Built OAI.MathematicalPhysics.Boltzmann.Branching.NormalReflectionGeometry (1.0s)
+✔ [3719/3775] Built Shock.Fredholm.CompactGraph (2.8s)
+✔ [3822/3834] Built Shock.Fredholm.Inverse (2.8s)
+✔ [3823/3834] Built OAI.MathematicalPhysics.Boltzmann.Collision.SphereIsometryMeasure (2.2s)
+✔ [3824/3836] Built OAI.MathematicalPhysics.Boltzmann.Approximation.ColoredDifferenceAlgebra (1.9s)
+✔ [3825/3836] Built Shock.Fredholm.SmallPerturbation (2.4s)
+✔ [3826/3836] Built OAI.MathematicalPhysics.Boltzmann.Branching.TriangularLinearMap (1.0s)
+✔ [3827/3837] Built OAI.MathematicalPhysics.Boltzmann.Collision.VelocityFourierMultiplier (2.9s)
+✔ [3828/3838] Built OAI.MathematicalPhysics.Boltzmann.Collision.AnalyticTools (2.1s)
+✔ [3829/3838] Built OAI.MathematicalPhysics.Boltzmann.Branching.SpacetimeFourierCoordinates (1.9s)
+✔ [3830/3838] Built OAI.MathematicalPhysics.Boltzmann.Branching.L2PairingBound (1.9s)
+✔ [3832/3858] Built Shock.Fredholm.QuadraticSolve (2.9s)
+✔ [3839/3948] Built OAI.MathematicalPhysics.Boltzmann.Branching.DatumBounds (1.7s)
+✔ [3909/3948] Built OAI.MathematicalPhysics.Boltzmann.Collision.FourierL2Identification (3.0s)
+✔ [3910/3948] Built OAI.MathematicalPhysics.Boltzmann.Admissibility (2.9s)
+✔ [3911/3953] Built OAI.MathematicalPhysics.Boltzmann.Branching.MarginalUniformIntegrability (1.8s)
+✔ [3912/3995] Built OAI.MathematicalPhysics.Boltzmann.Branching.Moments (2.1s)
+✔ [3926/4031] Built OAI.MathematicalPhysics.Boltzmann.Branching.AeWindowPatching (2.1s)
+✔ [3937/4059] Built OAI.MathematicalPhysics.Boltzmann.Collision.VelocityWeight (4.5s)
+✔ [3938/4113] Built OAI.MathematicalPhysics.Boltzmann.Approximation.CapLossScaling (2.5s)
+✔ [3939/4113] Built HardSpheres.PlaneIntegral (3.4s)
+✔ [3940/4113] Built HardSpheres.Directions (2.5s)
+✔ [3941/4120] Built Shock.Fredholm.EntireLimit (3.0s)
+✔ [3942/4120] Built Shock.Fredholm.Correlation (3.4s)
+✔ [3943/4120] Built OAI.MathematicalPhysics.Boltzmann.Collision.TransverseAverage (6.4s)
+✔ [3944/4120] Built Shock.Fredholm.Bridge (1.8s)
+⚠ [3945/4120] Built Shock.Fredholm.Algebra (1.4s)
+warning: Shock/Fredholm/Algebra.lean:68:19: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Shock/Fredholm/Algebra.lean:68:19: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Shock/Fredholm/Algebra.lean:70:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Shock/Fredholm/Algebra.lean:72:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Shock/Fredholm/Algebra.lean:74:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3946/4120] Built Shock.Fredholm.Logistic (2.2s)
+✔ [3947/4120] Built Shock.Fredholm.CompactMinimum (2.1s)
+✔ [3949/4120] Built Shock.Fredholm.Invariants (3.6s)
+✔ [3950/4120] Built Shock.Fredholm.LowerBound (2.9s)
+✔ [3951/4120] Built OAI.MathematicalPhysics.Boltzmann.Branching.PlaneChart (2.9s)
+⚠ [3952/4120] Built Shock.Fredholm.Transfer (3.9s)
+warning: Shock/Fredholm/Transfer.lean:71:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.swap_fredholm`:
+  [CompleteSpace Z]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace Z] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Shock/Fredholm/Transfer.lean:103:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.border_iff`:
+  [CompleteSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3953/4128] Built Shock.Fredholm.ScalarBound (2.0s)
+✔ [3954/4128] Built OAI.MathematicalPhysics.Boltzmann.Jets.JetProfiles (7.0s)
+⚠ [3955/4128] Built Shock.Fredholm.Fold (3.0s)
+warning: Shock/Fredholm/Fold.lean:93:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.Fold.triple_norm`:
+  [NormedSpace ℝ Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3956/4128] Built HardSpheres.PlaneGeometry (2.2s)
+⚠ [3957/4128] Built Shock.Fredholm.Continuation.CompactFredholmReduction (1.9s)
+warning: Shock/Fredholm/Continuation/CompactFredholmReduction.lean:17:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.Continuation.range_sup_of_fredholm_restriction`:
+  [CompleteSpace E]
+  [CompleteSpace F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] [CompleteSpace F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Shock/Fredholm/Continuation/CompactFredholmReduction.lean:54:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3959/4128] Built Shock.Fredholm.ScalarInverse (2.3s)
+✔ [3960/4135] Built OAI.MathematicalPhysics.Boltzmann.Collision.GaussianFrequency (2.6s)
+✔ [3961/4135] Built OAI.MathematicalPhysics.Boltzmann.Collision.AxialJointAnalytic (2.9s)
+⚠ [3963/4139] Built Shock.Fredholm.Continuation.FredholmQuotientReduction (2.6s)
+warning: Shock/Fredholm/Continuation/FredholmQuotientReduction.lean:15:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.Continuation.quotient_comp_surjective_of_range_sup`:
+  [CompleteSpace E]
+  [CompleteSpace F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] [CompleteSpace F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Shock/Fredholm/Continuation/FredholmQuotientReduction.lean:35:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3965/4139] Built HardSpheres.ChartIntegral (3.1s)
+✔ [3966/4145] Built Shock.Fredholm.FoldEquation (4.7s)
+✔ [3970/4145] Built Shock.Fredholm.TakensFormal.ForMathlib.SardMoreira.ToMathlib.ContinuousLinearMap (1.9s)
+✔ [3972/4145] Built Shock.Fredholm.TakensFormal.ForMathlib.SardMoreira.LinearAlgebra (1.9s)
+✔ [3974/4145] Built OAI.MathematicalPhysics.Boltzmann.Jets.JetBarrierKinetic (2.7s)
+✔ [3975/4145] Built Shock.Fredholm.TakensFormal.ForMathlib.SardMoreira.MeasureComap (1.4s)
+✔ [3977/4145] Built Shock.Fredholm.TakensFormal.ForMathlib.SardMoreira.NormedSpace (1.4s)
+✔ [3978/4145] Built Shock.Fredholm.TakensFormal.ForMathlib.SardMoreira.Topology (933ms)
+✔ [3979/4145] Built Shock.Fredholm.TakensFormal.ForMathlib.SardMoreira.ContinuousMultilinearMap (2.3s)
+⚠ [3980/4145] Built Shock.Fredholm.Auxiliary (5.7s)
+warning: Shock/Fredholm/Auxiliary.lean:57:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.Fold.solve`:
+  [CompleteSpace Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3981/4145] Built Shock.Fredholm.TakensFormal.ForMathlib.SardMoreira.ContDiff (3.2s)
+✔ [3982/4145] Built Shock.Fredholm.TakensFormal.ForMathlib.SardMoreira.UpperLowerSemicontinuous (1.7s)
+⚠ [3983/4145] Built Shock.Fredholm.Continuation.FredholmParameterReduction (2.3s)
+warning: Shock/Fredholm/Continuation/FredholmParameterReduction.lean:20:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.Continuation.index_snd_real`:
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Shock/Fredholm/Continuation/FredholmParameterReduction.lean:41:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.Continuation.parameter_reduction_fredholm_dimension`:
+  [CompleteSpace F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3984/4148] Built Shock.Fredholm.TakensFormal.ForMathlib.SardMoreira.MeasureBallSemicontinuous (1.9s)
+✔ [3985/4148] Built Shock.Fredholm.TakensFormal.SardInfra (4.1s)
+⚠ [3986/4148] Built Shock.Fredholm.Criterion (4.6s)
+warning: Shock/Fredholm/Criterion.lean:12:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.spatial_tail`:
+  [NormedSpace ℝ Z]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ Z] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3987/4150] Built OAI.MathematicalPhysics.Boltzmann.Branching.FiveGainRank (7.4s)
+✔ [3989/4153] Built Shock.Fredholm.Continuation.FredholmLevelChart (2.2s)
+✔ [3992/4191] Built Shock.Fredholm.TakensFormal.ForMathlib.SardMoreira.ContDiffMoreiraHolder (3.7s)
+⚠ [3996/4191] Built Shock.Fredholm.Continuation.CompactReducedNeighborhood (1.8s)
+warning: Shock/Fredholm/Continuation/CompactReducedNeighborhood.lean:21:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.Continuation.exists_compact_level_neighborhood`:
+  [NormedSpace ℝ E]
+  [NormedSpace ℝ F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] [NormedSpace ℝ F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3998/4197] Built OAI.MathematicalPhysics.Boltzmann.Branching.RedundantPlaneIntegral (2.0s)
+✔ [4000/4197] Built Shock.Fredholm.Continuation.FiniteIntervalCuts (1.0s)
+✔ [4001/4197] Built Shock.Fredholm.TakensFormal.ForMathlib.SardMoreira.UnifDoublingCover (1.8s)
+✔ [4002/4197] Built Shock.Fredholm.TakensFormal.ForMathlib.SardMoreira.ImplicitFunction (3.4s)
+✔ [4003/4248] Built Shock.Fredholm.Continuation.LevelSetHomeomorph (1.6s)
+⚠ [4004/4295] Built Shock.Fredholm.Continuation.CompactPerturbation (1.5s)
+warning: Shock/Fredholm/Continuation/CompactPerturbation.lean:18:48: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+✔ [4006/4295] Built Shock.Spaces (2.3s)
+⚠ [4007/4295] Built Shock.Fredholm.Continuation.ArcCutComponents (1.5s)
+warning: Shock/Fredholm/Continuation/ArcCutComponents.lean:31:5: Variable name `hfree` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hfree
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Shock/Fredholm/Continuation/ArcCutComponents.lean:55:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.Continuation.arc_interior_connected_off_cuts`:
+  [T2Space X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [T2Space X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [4008/4329] Built OAI.MathematicalPhysics.Boltzmann.Collision.CarlemanNormalCoordinates (3.3s)
+✔ [4010/4329] Built Shock.Fredholm.TakensFormal.ForMathlib.SardMoreira.LebesgueDensity (5.5s)
+✔ [4011/4329] Built Shock.Fredholm.TakensFormal.ForMathlib.SardMoreira.WithRPowDist (3.4s)
+✔ [4012/4329] Built Shock.Fredholm.TakensFormal.ForMathlib.SardMoreira.OuterMeasureDeriv (4.9s)
+✔ [4013/4329] Built Shock.Flight (2.6s)
+✔ [4014/4329] Built Shock.Plain (2.1s)
+✔ [4015/4332] Built Shock.Localization.Window (2.3s)
+✔ [4016/4332] Built Shock.Spatial.Inverse (2.8s)
+✔ [4017/4332] Built Shock.Plancherel (2.7s)
+✔ [4018/4332] Built Shock.DetailedBalance (2.8s)
+⚠ [4019/4332] Built Shock.Fredholm.Continuation.ArcFiniteCuts (1.4s)
+warning: Shock/Fredholm/Continuation/ArcFiniteCuts.lean:38:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.Continuation.exists_finite_arc_cut_gaps`:
+  [TopologicalSpace X]
+  [T2Space X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace X] [T2Space X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [4021/4332] Built Shock.Tails (2.5s)
+✔ [4022/4332] Built Shock.Gevrey.Taylor (2.4s)
+✔ [4023/4332] Built OAI.MathematicalPhysics.Boltzmann.Collision.WeightAlgebra (3.5s)
+⚠ [4024/4332] Built Shock.Fredholm.Continuation.FiniteArcDecomposition (1.0s)
+warning: Shock/Fredholm/Continuation/FiniteArcDecomposition.lean:35:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.Continuation.CompactIntervalArc.openRange_nonempty`:
+  [T2Space X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [T2Space X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Shock/Fredholm/Continuation/FiniteArcDecomposition.lean:38:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.Continuation.CompactIntervalArc.endpoints_ne`:
+  [T2Space X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [T2Space X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Shock/Fredholm/Continuation/FiniteArcDecomposition.lean:60:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.Continuation.IsCutArc.subset_compl`:
+  [T2Space X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [T2Space X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [4025/4332] Built Shock.Fredholm.TakensFormal.ForMathlib.SardMoreira.LocalEstimates (4.7s)
+✔ [4026/4332] Built Shock.Oscillation (3.5s)
+⚠ [4027/4333] Built Shock.Fredholm.Continuation.ArcVertexValence (1.6s)
+warning: Shock/Fredholm/Continuation/ArcVertexValence.lean:15:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.Continuation.CompactIntervalArc.exists_next_vertex`:
+  [T2Space X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [T2Space X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Shock/Fredholm/Continuation/ArcVertexValence.lean:33:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.Continuation.CompactIntervalArc.exists_previous_vertex`:
+  [T2Space X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [T2Space X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Shock/Fredholm/Continuation/ArcVertexValence.lean:55:23: Variable name `hvr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hvr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [4028/4333] Built OAI.MathematicalPhysics.Boltzmann.Collision.CarlemanOperator (2.2s)
+✔ [4029/4333] Built Shock.Maxwell (2.7s)
+✔ [4030/4333] Built Shock.Fredholm.Continuation.CompactIntervalParity (1.2s)
+✔ [4032/4334] Built Shock.Cut (2.2s)
+✔ [4033/4336] Built OAI.MathematicalPhysics.Boltzmann.Branching.GainNonnegative (2.9s)
+✔ [4034/4336] Built Shock.VelocityShift (2.4s)
+⚠ [4035/4336] Built Shock.Fredholm.Continuation.LevelSetArcs (2.1s)
+warning: Shock/Fredholm/Continuation/LevelSetArcs.lean:18:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.Continuation.exists_compact_level_arc`:
+  [T2Space E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [T2Space E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Shock/Fredholm/Continuation/LevelSetArcs.lean:131:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [4036/4337] Built Shock.Ends (2.8s)
+✔ [4038/4337] Built Shock.Shell (3.3s)
+✔ [4039/4337] Built OAI.MathematicalPhysics.Boltzmann.Collision.CollisionMeasure (4.2s)
+✔ [4040/4337] Built Shock.Fredholm.TakensFormal.ForMathlib.SardMoreira.Chart (11s)
+✔ [4043/4338] Built Shock.PathLimits (2.1s)
+✔ [4044/4338] Built Shock.Spec (2.4s)
+✔ [4045/4338] Built Shock.ShellInversion (2.8s)
+✔ [4046/4339] Built OAI.MathematicalPhysics.Boltzmann.Branching.NonnegativeGainCongruence (2.2s)
+✔ [4048/4339] Built OAI.MathematicalPhysics.Boltzmann.Compactness.KineticDensityMeasurable (3.3s)
+✔ [4050/4340] Built Shock.Neumann (3.8s)
+✔ [4051/4340] Built Shock.Fredholm.TakensFormal.ForMathlib.SardMoreira.ChartEstimates (4.8s)
+⚠ [4053/4340] Built Shock.Equation (2.8s)
+warning: Shock/Equation.lean:115:27: Variable name `hρ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hρ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [4054/4340] Built Shock.Observables (2.0s)
+✔ [4056/4342] Built Shock.Fields (3.3s)
+✔ [4057/4343] Built Shock.Extraction (4.1s)
+✔ [4058/4343] Built OAI.MathematicalPhysics.Boltzmann.Collision.GaussianEstimates (8.6s)
+✔ [4059/4343] Built Shock.Damped (2.8s)
+✔ [4060/4343] Built Shock.PlainSpace (3.2s)
+✔ [4061/4343] Built Shock.Fredholm.TakensFormal.ForMathlib.SardMoreira.MainTheorem (9.3s)
+✔ [4062/4343] Built Shock.Entropy (2.2s)
+✔ [4063/4343] Built Shock.Positive (2.4s)
+✔ [4064/4343] Built Shock.Loss (2.1s)
+✔ [4065/4343] Built Shock.ShiftFlux (2.2s)
+✔ [4066/4343] Built Shock.Taper (2.5s)
+✔ [4069/4346] Built Shock.GaussianFlux (2.6s)
+✔ [4070/4346] Built Shock.Free (2.6s)
+✔ [4071/4346] Built Shock.Fredholm.TakensFormal.Sard (2.1s)
+✔ [4072/4346] Built OAI.MathematicalPhysics.Boltzmann.Approximation.RegularizedLogBounds (2.4s)
+✔ [4074/4346] Built Shock.Maximum (1.0s)
+✔ [4075/4346] Built Shock.Squeeze (2.1s)
+✔ [4077/4346] Built Shock.MaxwellFlux (2.2s)
+✔ [4078/4347] Built Shock.Fredholm.Continuation.SardRegularValues (1.7s)
+✔ [4079/4347] Built Shock.LowerWeight (2.1s)
+✔ [4080/4349] Built Shock.LocalFlight (2.3s)
+✔ [4082/4349] Built Shock.Compact (2.4s)
+✔ [4083/4349] Built Shock.Equilibrium (2.4s)
+✔ [4084/4349] Built OAI.MathematicalPhysics.Boltzmann.Compactness.EntropyIntegralBalance (2.0s)
+✔ [4085/4349] Built Shock.MaxwellMoment (2.2s)
+✔ [4087/4351] Built Shock.EndChecks (2.2s)
+⚠ [4089/4351] Built Shock.Fredholm.Continuation.RegularValueTransfer (2.3s)
+warning: Shock/Fredholm/Continuation/RegularValueTransfer.lean:55:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [4091/4351] Built Shock.Transport (3.0s)
+✔ [4092/4353] Built Shock.Roots (2.5s)
+✔ [4094/4353] Built OAI.MathematicalPhysics.Boltzmann.Collision.ScalarEntropyConvex (3.4s)
+✔ [4098/4354] Built Shock.Fredholm.Continuation.ReducedCharts (1.9s)
+⚠ [4100/4405] Built Shock.Sanity (2.5s)
+warning: Shock/Sanity.lean:85:34: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7851/8167] Built Shock.Fredholm.Continuation.Reduction (3.2s)
+warning: Shock/Fredholm/Continuation/Reduction.lean:17:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.Continuation.indexOne_open`:
+  [CompleteSpace F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [7910/8168] Built OAI.MathematicalPhysics.Boltzmann.Jets.GeometricSlice (4.7s)
+✔ [7913/8176] Built Shock.Fredholm.Continuation.Parity (2.3s)
+✔ [7925/8301] Built Shock.Fredholm.Continuation.Regular (2.3s)
+✔ [9099/9348] Built OAI.MathematicalPhysics.Boltzmann.Collision.SheetGain (4.2s)
+✔ [9100/9348] Built Shock.Fredholm.Continuation.Crossing (2.7s)
+⚠ [9101/9348] Built Challenge (4.5s)
+warning: Challenge.lean:113:8: declaration uses `sorry`
+warning: Challenge.lean:118:8: declaration uses `sorry`
+warning: Challenge.lean:127:8: declaration uses `sorry`
+warning: Challenge.lean:130:8: declaration uses `sorry`
+warning: Challenge.lean:133:8: declaration uses `sorry`
+warning: Challenge.lean:137:8: declaration uses `sorry`
+warning: Challenge.lean:146:8: declaration uses `sorry`
+warning: Challenge.lean:154:8: declaration uses `sorry`
+warning: Challenge.lean:163:8: declaration uses `sorry`
+warning: Challenge.lean:167:8: declaration uses `sorry`
+warning: Challenge.lean:170:8: declaration uses `sorry`
+warning: Challenge.lean:174:8: declaration uses `sorry`
+warning: Challenge.lean:178:8: declaration uses `sorry`
+warning: Challenge.lean:183:8: declaration uses `sorry`
+warning: Challenge.lean:187:8: declaration uses `sorry`
+warning: Challenge.lean:190:8: declaration uses `sorry`
+warning: Challenge.lean:200:8: declaration uses `sorry`
+warning: Challenge.lean:209:8: declaration uses `sorry`
+warning: Challenge.lean:215:8: declaration uses `sorry`
+warning: Challenge.lean:228:8: declaration uses `sorry`
+warning: Challenge.lean:236:8: declaration uses `sorry`
+✔ [9103/9348] Built OAI.MathematicalPhysics.Boltzmann.Branching.ChartPointLift (4.9s)
+✔ [9104/9348] Built OAI.MathematicalPhysics.Boltzmann.Compactness.UniformGain (3.7s)
+✔ [9105/9348] Built OAI.MathematicalPhysics.Boltzmann.Collision.SheetIntervals (2.7s)
+✔ [9106/9348] Built OAI.MathematicalPhysics.Boltzmann.Collision.AxialAtomicSheet (1.9s)
+✔ [9107/9348] Built OAI.MathematicalPhysics.Boltzmann.Collision.SheetMixtures (1.6s)
+✔ [9108/9348] Built OAI.MathematicalPhysics.Boltzmann.Branching.HotGainReduction (2.3s)
+✔ [9109/9348] Built OAI.MathematicalPhysics.Boltzmann.Branching.PowerDiskMixture (2.9s)
+✔ [9110/9348] Built OAI.MathematicalPhysics.Boltzmann.Jets.JetBarriers (7.0s)
+✔ [9111/9348] Built OAI.MathematicalPhysics.Boltzmann.Branching.HotQuadraticGain (4.5s)
+✔ [9112/9348] Built OAI.MathematicalPhysics.Boltzmann.Jets.TorusChart (2.1s)
+✔ [9113/9348] Built OAI.MathematicalPhysics.Boltzmann.Branching.MixedRealGain (1.0s)
+✔ [9114/9348] Built OAI.MathematicalPhysics.Boltzmann.Jets.JetPeriodicDatum (8.5s)
+✔ [9115/9348] Built OAI.MathematicalPhysics.Boltzmann.Jets.AnnularEnvelopes (4.5s)
+✔ [9116/9348] Built OAI.MathematicalPhysics.Boltzmann.Jets.JetSupersolutions (5.1s)
+✔ [9117/9348] Built OAI.MathematicalPhysics.Boltzmann.Jets.TorusAnnularIntegrability (2.1s)
+✔ [9118/9348] Built OAI.MathematicalPhysics.Boltzmann.Branching.CompressedAxialDecay (2.3s)
+✔ [9119/9348] Built OAI.MathematicalPhysics.Boltzmann.Jets.JetEnvelopeTimeIntegral (3.2s)
+✔ [9120/9348] Built OAI.MathematicalPhysics.Boltzmann.Branching.CommonMomentEnvelope (2.3s)
+✔ [9121/9348] Built OAI.MathematicalPhysics.Boltzmann.Jets.TorusTailRegions (1.8s)
+✔ [9122/9348] Built OAI.MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations (3.9s)
+✔ [9123/9348] Built OAI.MathematicalPhysics.Boltzmann.Branching.VanishingMajorant (1.9s)
+✔ [9124/9348] Built OAI.MathematicalPhysics.Boltzmann.Branching.AverageMajorant (2.0s)
+✔ [9125/9348] Built OAI.MathematicalPhysics.Boltzmann.Branching.MovingCutoffWeakLimit (2.2s)
+✔ [9126/9348] Built OAI.MathematicalPhysics.Boltzmann.Branching.VaryingBoundedMultiplier (1.7s)
+✔ [9127/9348] Built OAI.MathematicalPhysics.Boltzmann.Compactness.UniformIntegrability (2.4s)
+✔ [9128/9348] Built OAI.MathematicalPhysics.Boltzmann.Jets.SpatialCutoffIntegrability (2.2s)
+✔ [9129/9348] Built OAI.MathematicalPhysics.Boltzmann.Compactness.NormalizedKernelAction (2.6s)
+✔ [9130/9348] Built OAI.MathematicalPhysics.Boltzmann.Branching.TightApproximation (1.9s)
+✔ [9131/9348] Built OAI.MathematicalPhysics.Boltzmann.Branching.RedundantParameterSupport (1.8s)
+✔ [9132/9348] Built OAI.MathematicalPhysics.Boltzmann.Jets.FreeCoreGainKernel (2.0s)
+✔ [9133/9348] Built OAI.MathematicalPhysics.Boltzmann.Collision.AxialSecondMismatch (2.6s)
+✔ [9134/9348] Built OAI.MathematicalPhysics.Boltzmann.Jets.JetCoreConvergence (3.8s)
+✔ [9135/9348] Built OAI.MathematicalPhysics.Boltzmann.Jets.JetCoreMomentBound (5.3s)
+✔ [9136/9348] Built OAI.MathematicalPhysics.Boltzmann.Branching.HalfGaussianMoment (2.0s)
+✔ [9137/9348] Built OAI.MathematicalPhysics.Boltzmann.Collision.VelocityPolynomialBounds (2.4s)
+✔ [9138/9348] Built OAI.MathematicalPhysics.Boltzmann.Collision.CollisionWeakMarginals (4.4s)
+✔ [9139/9348] Built OAI.MathematicalPhysics.Boltzmann.Branching.DensityCompactness (2.6s)
+✔ [9140/9348] Built HardSpheres.CollisionL1 (2.7s)
+✔ [9141/9348] Built OAI.MathematicalPhysics.Boltzmann.Approximation.CutoffLossFrequency (3.3s)
+✔ [9142/9348] Built OAI.MathematicalPhysics.Boltzmann.Branching.OuterTightness (2.1s)
+✔ [9143/9348] Built OAI.MathematicalPhysics.Boltzmann.Branching.RawPairCompactness (1.9s)
+✔ [9144/9348] Built OAI.MathematicalPhysics.Boltzmann.Compactness.PairRepresentative (2.0s)
+✔ [9145/9348] Built OAI.MathematicalPhysics.Boltzmann.Branching.IncomingLossRate (3.4s)
+✔ [9146/9348] Built OAI.MathematicalPhysics.Boltzmann.Collision.CollisionDissipation (4.9s)
+✔ [9147/9348] Built OAI.MathematicalPhysics.Boltzmann.Branching.NormalGainMeasureActions (2.7s)
+✔ [9148/9348] Built HardSpheres.WeakBounds (2.6s)
+✔ [9149/9348] Built OAI.MathematicalPhysics.Boltzmann.Branching.RadialReflectionChangeVariables (3.1s)
+✔ [9150/9348] Built HardSpheres.WeakForm (2.2s)
+✔ [9151/9348] Built OAI.MathematicalPhysics.Boltzmann.Collision.SphereDirectionAbsolute (1.0s)
+✔ [9152/9348] Built HardSpheres.Maxwellian (2.4s)
+✔ [9153/9348] Built OAI.MathematicalPhysics.Boltzmann.Approximation.PositiveSourceFormula (3.8s)
+✔ [9154/9348] Built OAI.MathematicalPhysics.Boltzmann.Branching.NormalOutgoingSymmetry (2.5s)
+✔ [9155/9348] Built HardSpheres.Reflection (2.3s)
+✔ [9156/9348] Built OAI.MathematicalPhysics.Boltzmann.Collision.CarlemanIdentity (4.8s)
+✔ [9157/9348] Built Shock.Cylinder (3.4s)
+✔ [9158/9348] Built OAI (1.8s)
+✔ [9159/9348] Built HardSpheres.CarlemanBridge (2.4s)
+✔ [9160/9348] Built Shock.Birth (1.8s)
+✔ [9161/9348] Built HardSpheres.GainMeasure (2.2s)
+✔ [9162/9348] Built Shock.Outgoing (2.9s)
+✔ [9163/9348] Built HardSpheres.SmallInput (3.4s)
+✔ [9164/9348] Built HardSpheres.ChartMeasure (3.1s)
+✔ [9165/9348] Built HardSpheres.GainRegion (2.9s)
+✔ [9166/9348] Built Shock.Povzner (3.1s)
+✔ [9167/9348] Built HardSpheres.PlaneBounds (2.5s)
+✔ [9168/9348] Built Shock.TaperAngular (2.7s)
+✔ [9169/9348] Built HardSpheres.GainSplit (2.2s)
+✔ [9170/9348] Built Shock.TaperPair (2.6s)
+✔ [9171/9348] Built HardSpheres.LinearGain (2.3s)
+✔ [9172/9348] Built HardSpheres.Frequency (2.3s)
+✔ [9173/9348] Built HardSpheres.Quadratic (2.3s)
+✔ [9174/9348] Built HardSpheres.HighVelocity (2.2s)
+✔ [9175/9348] Built Shock.Passage (2.7s)
+✔ [9176/9348] Built HardSpheres.GaussianGain (2.4s)
+✔ [9177/9348] Built HardSpheres.Expansion (2.1s)
+✔ [9178/9348] Built Shock.Fredholm.Linearized (2.2s)
+✔ [9179/9348] Built HardSpheres.GaussianComparison (2.4s)
+✔ [9180/9348] Built Shock.Weak (2.8s)
+✔ [9181/9348] Built HardSpheres (1.7s)
+✔ [9182/9348] Built Shock.Fredholm.StrictTail (2.4s)
+✔ [9183/9348] Built Shock.Fredholm.Gaussian (2.1s)
+✔ [9184/9348] Built Shock.Balance (2.5s)
+✔ [9185/9348] Built Shock.GainGap (2.6s)
+✔ [9186/9348] Built Shock.Fredholm.Collision (2.9s)
+✔ [9187/9348] Built Shock.Fredholm.HighInverse (2.9s)
+✔ [9188/9348] Built Shock.Flux (2.2s)
+✔ [9189/9348] Built Shock.Isolation (2.3s)
+✔ [9190/9348] Built Shock.Fredholm.Scheffe (2.2s)
+✔ [9191/9348] Built Shock.Fredholm.Bilinear (2.0s)
+✔ [9192/9348] Built Shock.Fredholm.Moments (2.7s)
+✔ [9193/9348] Built Shock.Lower (2.4s)
+✔ [9194/9348] Built Shock.Fredholm.Source (2.2s)
+✔ [9195/9348] Built Shock.Residual (2.9s)
+✔ [9196/9348] Built Shock.Tests (3.7s)
+✔ [9197/9348] Built Shock.ShellTrace (3.3s)
+⚠ [9198/9348] Built Shock.Fredholm.Border (4.7s)
+warning: Shock/Fredholm/Border.lean:34:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.residual_transfer`:
+  [CompleteSpace G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Shock/Fredholm/Border.lean:49:0: automatically included section variable(s) unused in theorem `Shock.Fredholm.residual_border_inverse`:
+  [CompleteSpace Z]
+  [CompleteSpace G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace Z] [CompleteSpace G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9199/9348] Built Shock.Fredholm.Conservation (2.7s)
+✔ [9200/9348] Built Shock.Fredholm.Multipliers (2.9s)
+✔ [9201/9348] Built Shock.Frequency (3.1s)
+✔ [9202/9348] Built Shock.Restricted (2.7s)
+✔ [9203/9348] Built Shock.Normal (2.9s)
+✔ [9204/9348] Built Shock.Fredholm.Maxwellian (2.8s)
+✔ [9205/9348] Built Shock.Extrema (2.1s)
+✔ [9206/9348] Built Shock.Split (2.6s)
+✔ [9207/9348] Built Shock.Grazing (2.7s)
+✔ [9208/9348] Built Shock.Columns (2.9s)
+✔ [9209/9348] Built Shock.Fredholm.Lift (2.8s)
+✔ [9210/9348] Built Shock.TaperChange (2.8s)
+✔ [9211/9348] Built Shock.Averages (2.0s)
+✔ [9212/9348] Built Shock.Dissipation (2.4s)
+✔ [9213/9348] Built Shock.HighStep (2.5s)
+✔ [9214/9348] Built Shock.Fredholm.PhysicalField (3.2s)
+✔ [9215/9348] Built Shock.Fredholm.Exchange (3.3s)
+✔ [9216/9348] Built Shock.Centered (3.1s)
+✔ [9217/9348] Built Shock.Absolute (2.8s)
+✔ [9218/9348] Built Shock.Production (3.2s)
+✔ [9219/9348] Built Shock.Uniform (3.1s)
+✔ [9220/9348] Built Shock.Fredholm.KernelChart (3.1s)
+✔ [9221/9348] Built Shock.Fredholm.Weights (3.1s)
+✔ [9222/9348] Built Shock.TaperFlux (3.2s)
+✔ [9223/9348] Built Shock.Bands (3.3s)
+✔ [9224/9348] Built Shock.Sublinear (2.6s)
+✔ [9225/9348] Built Shock.Rigidity (3.4s)
+✔ [9226/9348] Built Shock.Fatou (2.7s)
+✔ [9227/9348] Built Shock.Fredholm.RegularChart (2.8s)
+✔ [9228/9348] Built Shock.Fredholm.CollisionForm (3.4s)
+✔ [9229/9348] Built Shock.TaperPeak (2.6s)
+✔ [9230/9348] Built Shock.Recovery (2.4s)
+✔ [9231/9348] Built Shock.Size (2.5s)
+✔ [9232/9348] Built Shock.Regularize (2.4s)
+✔ [9233/9348] Built Shock.Fredholm.GraphVariation (2.6s)
+✔ [9234/9348] Built Shock.Fredholm.QuadraticFlux (3.1s)
+✔ [9235/9348] Built Shock.HighRecovery (2.9s)
+✔ [9236/9348] Built Shock.First (3.2s)
+✔ [9237/9348] Built Shock.OscDiff (2.9s)
+✔ [9238/9348] Built Shock.EntropyBalance (2.8s)
+✔ [9239/9348] Built Shock.Fredholm.LowTerms (2.6s)
+✔ [9240/9348] Built Shock.Fredholm.Rigidity (2.6s)
+✔ [9241/9348] Built Shock.SecondLaw (2.1s)
+✔ [9242/9348] Built Shock.Modulation (2.0s)
+✔ [9243/9348] Built Shock.Fredholm.LocalKinetic (2.5s)
+✔ [9244/9348] Built Shock.Fredholm.Liouville (2.4s)
+✔ [9245/9348] Built Shock.Budget (2.7s)
+✔ [9246/9348] Built Shock.Recenter (2.3s)
+✔ [9247/9348] Built Shock.HalfPower (2.5s)
+✔ [9248/9348] Built Shock.Fredholm.VelocityInverse (2.4s)
+✔ [9249/9348] Built Shock.Fredholm.Expect (3.1s)
+✔ [9250/9348] Built Shock.Classify (2.7s)
+✔ [9251/9348] Built Shock.Probe (3.3s)
+✔ [9252/9348] Built Shock.GainRegular (2.7s)
+⚠ [9253/9348] Built Shock.Fredholm.Slice (3.2s)
+warning: Shock/Fredholm/Slice.lean:67:0: Definition `sliceSpecial` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+✔ [9254/9348] Built Shock.Fredholm.GaussianMoments (3.1s)
+✔ [9255/9348] Built Shock.RelativeEvents (3.6s)
+✔ [9256/9348] Built Shock.Polarization (2.5s)
+✔ [9257/9348] Built Shock.Holder (2.8s)
+✔ [9258/9348] Built Shock.Fredholm.TangentFlux (2.7s)
+✔ [9259/9348] Built Shock.SmoothGain (2.7s)
+✔ [9260/9348] Built Shock.PairEnergy (3.1s)
+✔ [9261/9348] Built Shock.Fredholm.Sonic (3.0s)
+✔ [9262/9348] Built Shock.FrequencyBounds (2.4s)
+✔ [9263/9348] Built Shock.ShortIntervals (2.7s)
+✔ [9264/9348] Built Shock.Fredholm.Ends (2.4s)
+✔ [9265/9348] Built Shock.BilinearBound (2.6s)
+✔ [9266/9348] Built Shock.NormalFlux (2.9s)
+⚠ [9267/9348] Built Shock.Fredholm.PhysicalCriterion (2.6s)
+warning: Shock/Fredholm/PhysicalCriterion.lean:59:0: Definition `constantSpecial` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Shock/Fredholm/PhysicalCriterion.lean:60:0: Definition `fieldSpecial` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+✔ [9268/9348] Built Shock.Bilinear (3.0s)
+✔ [9269/9348] Built Shock.FluxWindow (2.4s)
+⚠ [9270/9348] Built Shock.Fredholm.CompactIndex (2.9s)
+warning: Shock/Fredholm/CompactIndex.lean:55:0: Definition `velocitySpecial` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+✔ [9271/9348] Built Shock.Advection (2.8s)
+✔ [9272/9348] Built Shock.Peak (2.7s)
+✔ [9273/9348] Built Shock.Fredholm.VelocityRange (2.0s)
+✔ [9274/9348] Built Shock.Coefficients (2.6s)
+✔ [9275/9348] Built Shock.ProfileMoments (2.5s)
+✔ [9276/9348] Built Shock.Fredholm.Corrector (2.7s)
+✔ [9277/9348] Built Shock.PlainProfile (2.3s)
+✔ [9278/9348] Built Shock.SourceOp (2.0s)
+✔ [9279/9348] Built Shock.Theorem (1.9s)
+✔ [9280/9348] Built Shock.Fredholm.Projection (2.5s)
+✔ [9281/9348] Built Shock.Isometry (2.5s)
+✔ [9282/9348] Built Shock.HighOutput (2.6s)
+✔ [9283/9348] Built Shock.Fredholm.Collective (2.7s)
+✔ [9284/9348] Built Shock.Fredholm.AcousticFlux (2.8s)
+✔ [9285/9348] Built Shock.Intermediate (2.5s)
+✔ [9286/9348] Built Shock.Fredholm.VariableCorrection (2.8s)
+✔ [9287/9348] Built Shock.Fredholm.GasContinuity (2.9s)
+✔ [9288/9348] Built Shock.EquiSource (2.7s)
+✔ [9289/9348] Built Shock.Fredholm.EndPaths (2.7s)
+✔ [9290/9348] Built Shock.Ascoli (2.6s)
+⚠ [9291/9348] Built Shock.Fredholm.ExtendedCriterion (4.1s)
+warning: Shock/Fredholm/ExtendedCriterion.lean:16:0: Definition `velocityEnvelope` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Shock/Fredholm/ExtendedCriterion.lean:17:0: Definition `constantOnVelocity` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Shock/Fredholm/ExtendedCriterion.lean:18:0: Definition `twoEndVelocity` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+✔ [9292/9348] Built Shock.Reduction (2.4s)
+✔ [9293/9348] Built Shock.Fredholm.Secant (3.4s)
+✔ [9294/9348] Built Shock.Fredholm.SonicInverse (2.7s)
+✔ [9295/9348] Built Shock.Linearization (3.3s)
+✔ [9296/9348] Built Shock.Fredholm.Crossing (3.0s)
+✔ [9297/9348] Built Shock.Fredholm.Split (3.7s)
+✔ [9298/9348] Built Shock.Fredholm.Blend (2.5s)
+✔ [9299/9348] Built Shock.Fredholm.Triangle (2.8s)
+✔ [9300/9348] Built Shock.Fredholm.TriangleBound (2.5s)
+✔ [9301/9348] Built Shock.Fredholm.PathVariation (3.4s)
+⚠ [9302/9348] Built Shock.Fredholm.BorderEstimate (2.9s)
+warning: Shock/Fredholm/BorderEstimate.lean:44:0: Definition `borderStep` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+✔ [9303/9348] Built Shock.Fredholm.ReferenceError (2.4s)
+⚠ [9304/9348] Built Shock.Fredholm.ReferenceInverse (2.3s)
+warning: Shock/Fredholm/ReferenceInverse.lean:56:0: Definition `removePhase` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+✔ [9305/9348] Built Shock.Fredholm.ChordResidual (2.6s)
+⚠ [9306/9348] Built Shock.Fredholm.FullIndex (2.7s)
+warning: Shock/Fredholm/FullIndex.lean:32:0: Definition `graphIndex` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+✔ [9307/9348] Built Shock.Fredholm.ResidualBound (2.2s)
+✔ [9308/9348] Built Shock.Fredholm.PathEquation (2.5s)
+✔ [9309/9348] Built Shock.Fredholm.NegativeContact (2.9s)
+✔ [9310/9348] Built Shock.Fredholm.SmoothEnds (3.2s)
+⚠ [9311/9348] Built Shock.Fredholm.StartingSolution (4.1s)
+warning: Shock/Fredholm/StartingSolution.lean:40:0: Definition `graphSolve` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+✔ [9312/9348] Built Shock.Fredholm.Slab (2.7s)
+✔ [9313/9348] Built Shock.Fredholm.Minimum (2.5s)
+✔ [9314/9348] Built Shock.Fredholm.BoundedMap (3.8s)
+✔ [9315/9348] Built Shock.Fredholm.WeightedSonic (3.4s)
+✔ [9316/9348] Built Shock.Localization.EndControl (3.0s)
+✔ [9317/9348] Built Shock.Assembly (2.6s)
+✔ [9318/9348] Built Shock.Fredholm.Positivity (2.2s)
+✔ [9319/9348] Built Shock.Fredholm.SonicUniqueness (2.7s)
+✔ [9320/9348] Built Shock.Fredholm.Incoming (2.8s)
+✔ [9321/9348] Built Shock.Fredholm.Exhaustive (2.5s)
+✔ [9322/9348] Built Shock.Fredholm.ResidualZero (3.3s)
+✔ [9323/9348] Built Shock.Fredholm.StrictShock (2.8s)
+✔ [9324/9348] Built Shock.Localization.Entrance (3.2s)
+✔ [9325/9348] Built Shock.Fredholm.PhiDerivative (2.0s)
+✔ [9326/9348] Built Shock.Localization.Residual (2.8s)
+✔ [9327/9348] Built Shock.Gevrey.Phase (3.4s)
+✔ [9328/9348] Built Shock.Fredholm.Global (2.8s)
+✔ [9329/9348] Built Shock.Localization (2.3s)
+✔ [9330/9348] Built Shock.Fredholm.Interface (2.3s)
+✔ [9331/9348] Built Shock.Gevrey.Weighted (2.9s)
+✔ [9332/9348] Built Shock.Fredholm.Physical (2.1s)
+✔ [9333/9348] Built Shock.Fredholm.Translation (2.1s)
+✔ [9334/9348] Built Shock.Main (2.0s)
+✔ [9335/9348] Built Shock.Spatial.Orbit (4.6s)
+✔ [9336/9348] Built Shock.Spatial (2.9s)
+✔ [9337/9348] Built Shock.Gevrey.Derivatives (2.5s)
+✔ [9338/9348] Built Shock.Gevrey.Quadratic (2.4s)
+✔ [9339/9348] Built Shock.Gevrey.Pair (2.7s)
+✔ [9340/9348] Built Shock.Gevrey.Majorant (2.1s)
+✔ [9341/9348] Built Shock.Gevrey.Slab (2.3s)
+✔ [9342/9348] Built Shock.Gevrey.Bounds (2.5s)
+✔ [9343/9348] Built Shock.Gevrey.Unweighted (3.3s)
+✔ [9344/9348] Built Shock.Gevrey.Analytic (2.2s)
+✔ [9345/9348] Built Shock.Gevrey.Uniform (2.0s)
+✔ [9346/9348] Built Shock.Solution (2.1s)
+✔ [9347/9348] Built Shock (1.7s)
+Build completed successfully (9348 jobs).

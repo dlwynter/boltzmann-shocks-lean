@@ -1,0 +1,33 @@
+name: Verify Lean
+'on':
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      LEAN_NUM_THREADS: "2"
+    steps:
+      - name: Check out the requested revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check the source snapshot
+        run: |
+          sha256sum --check --quiet SHA256SUMS
+          python3 audit/coverage.py
+      - name: Set up Lean using the pinned toolchain
+        uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c # v1.8.0
+        with:
+          auto-config: "false"
+          use-github-cache: "false"
+          use-mathlib-cache: "false"
+          build: "false"
+          test: "false"
+          lint: "false"
+      - name: Build, compare statements, audit axioms and replay the solution
+        run: bash verify.sh --cache

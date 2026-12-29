@@ -1,0 +1,47 @@
+Shock.strong_shock → Shock.Fredholm.physical_existence
+Shock.strong_shock → Shock.Fredholm.physical_existence → Shock.Assembly.slab_compact → Shock.isCompact_phased_profiles
+Shock.strong_shock → Shock.Fredholm.physical_existence → Shock.Assembly.sonic_limit_full → Shock.sonic_limit
+Shock.strong_shock → Shock.Fredholm.physical_existence → Shock.Fredholm.arbitrary_amplitude → Shock.Fredholm.global_existence → Shock.Fredholm.Phi_index → Shock.Fredholm.physical_index
+Shock.strong_shock → Shock.Fredholm.physical_existence → Shock.Fredholm.arbitrary_amplitude → Shock.Fredholm.global_existence → Shock.Fredholm.Continuation.crossing → Shock.Fredholm.Continuation.trap_half_level → Shock.Fredholm.Continuation.parity_contradiction
+Shock.strong_shock → Shock.Fredholm.physical_existence → Shock.Assembly.slab_compact → Shock.isCompact_phased_profiles → Shock.local_profile_compactness → Shock.UniformMoments.compactness → Shock.UniformWeight8.compactness → Shock.LocalLimit.entire → Shock.EntropyInequality.rigid
+Shock.EntropyInequality.rigid → Shock.Fluxes.equilibrium
+Shock.EntropyInequality.rigid → Shock.balance_of_dissipation
+Shock.EntropyInequality.rigid → Shock.Fluxes.equilibrium → Shock.equilibrium_parameters → Shock.equilibrium_shape
+Shock.EntropyInequality.rigid → Shock.Fluxes.equilibrium → Shock.equilibrium_parameters → Shock.equilibrium_shape → Shock.DetailedBalance.positive
+Shock.EntropyInequality.rigid → Shock.Fluxes.equilibrium → Shock.equilibrium_parameters → Shock.equilibrium_shape → Shock.DetailedBalance.log_form → Shock.Fredholm.invariant_polynomial
+Shock.weak_profile_uniqueness → Shock.Fredholm.exhaustive_weak
+Shock.weak_profile_uniqueness → Shock.Fredholm.weak_exhaustive
+Shock.weak_profile_uniqueness → Shock.Assembly.sonic_limit_full → Shock.sonic_limit
+HardSphereShock.existence → Shock.strong_shock
+HardSphereShock.existence → Shock.strong_shock → Shock.Fredholm.physical_existence → Shock.Fredholm.arbitrary_amplitude → Shock.Fredholm.global_existence → Shock.Fredholm.Phi_index
+HardSphereShock.existence → Shock.strong_shock → Shock.Fredholm.physical_existence → Shock.Assembly.slab_compact → Shock.isCompact_phased_profiles → Shock.local_profile_compactness → Shock.uniform_moments → Shock.uniform_density
+HardSphereShock.existence → Shock.strong_shock → Shock.Fredholm.physical_existence → Shock.Assembly.slab_compact → Shock.isCompact_phased_profiles → Shock.local_profile_compactness → Shock.uniform_moments → Shock.Profile.recover_fourth
+HardSphereShock.existence → Shock.strong_shock → Shock.Fredholm.physical_existence → Shock.Assembly.slab_compact → Shock.isCompact_phased_profiles → Shock.local_profile_compactness → Shock.uniform_moments → Shock.uniform_density → Shock.density_point → Shock.short_intervals
+HardSphereShock.weak_uniqueness → Shock.weak_profile_uniqueness
+HardSphereShock.weak_uniqueness → HardSphereShock.IsProfile.to_internal
+HardSphereShock.weak_uniqueness → HardSphereShock.invariant_of_unique
+HardSphereShock.weak_uniqueness → Shock.weak_profile_uniqueness → Shock.Fredholm.exhaustive_weak → Shock.Fredholm.fixed_neighborhood_unique
+HardSphereShock.weak_uniqueness → Shock.weak_profile_uniqueness → Shock.Assembly.sonic_limit_full → Shock.sonic_limit
+HardSphereShock.weak_uniqueness → HardSphereShock.invariant_of_unique → HardSphereShock.IsProfile.isometry → HardSphereShock.Q_isometry
+HardSphereShock.exponential_localization → Shock.exponential_localization
+HardSphereShock.exponential_localization → HardSphereShock.IsProfile.to_internal
+HardSphereShock.exponential_localization → Shock.exponential_localization → Shock.Fredholm.Localization.oriented → Shock.Fredholm.Localization.endControl
+HardSphereShock.exponential_localization → Shock.exponential_localization → Shock.Fredholm.Localization.oriented → Shock.Fredholm.Localization.uniformEntry
+HardSphereShock.exponential_localization → Shock.exponential_localization → Shock.Fredholm.Localization.oriented → Shock.Fredholm.Localization.shockResidual
+HardSphereShock.exponential_localization → Shock.exponential_localization → Shock.Fredholm.Localization.oriented → Shock.Fredholm.Localization.endControl → Shock.Fredholm.Localization.weakEndControl → Shock.Fredholm.reference_inverse
+HardSphereShock.exponential_localization → Shock.exponential_localization → Shock.Fredholm.Localization.oriented → Shock.Fredholm.Localization.uniformEntry → Shock.Fredholm.Localization.weakEntry → Shock.Fredholm.exhaustive_weak
+HardSphereShock.exponential_localization → Shock.exponential_localization → Shock.Fredholm.Localization.oriented → Shock.Fredholm.Localization.uniformEntry → Shock.Fredholm.Localization.weakEntry → Shock.Assembly.sonic_limit_full
+HardSphereShock.exponential_localization → Shock.exponential_localization → Shock.Fredholm.Localization.oriented → Shock.Fredholm.Localization.uniformEntry → Shock.Fredholm.Localization.awayEntry → _private.Shock.Localization.Entrance.0.Shock.Fredholm.Localization.slabTail → Shock.Assembly.slab_compact
+HardSphereShock.exponential_localization → Shock.exponential_localization → Shock.Fredholm.Localization.oriented → Shock.Fredholm.Localization.shockResidual → _private.Shock.Localization.Residual.0.Shock.Fredholm.Localization.weightedKinetic → _private.Shock.Localization.Residual.0.Shock.Fredholm.Localization.weightedResidual → Shock.Fredholm.Localization.windowGraph
+HardSphereShock.classical_solution → SpatialRegularity.spatial_regularity
+HardSphereShock.classical_solution → SpatialRegularity.SmoothDecay.physical
+HardSphereShock.classical_solution → HardSphereShock.source_regular
+HardSphereShock.derivative_decay → SpatialRegularity.spatial_regularity
+HardSphereShock.derivative_decay → SpatialRegularity.SmoothDecay.pointwise
+SpatialRegularity.spatial_regularity → SpatialRegularity.reconstruct_decay
+SpatialRegularity.spatial_regularity → SpatialRegularity.profiles_orbit → Shock.Fredholm.Localization.oriented
+SpatialRegularity.spatial_regularity → SpatialRegularity.profiles_orbit → SpatialRegularity.orbit_from_ends → SpatialRegularity.smooth_weighted_orbit
+SpatialRegularity.spatial_regularity → SpatialRegularity.profiles_orbit → SpatialRegularity.orbit_from_ends → SpatialRegularity.smooth_weighted_orbit → SpatialRegularity.kinetic_shift → Shock.Fredholm.full_line_fredholm
+SpatialRegularity.spatial_regularity → SpatialRegularity.profiles_orbit → SpatialRegularity.orbit_from_ends → SpatialRegularity.smooth_weighted_orbit → SpatialRegularity.kinetic_shift → SpatialRegularity.smooth_shift → SpatialRegularity.split
+SpatialRegularity.spatial_regularity → SpatialRegularity.profiles_orbit → SpatialRegularity.orbit_from_ends → SpatialRegularity.smooth_weighted_orbit → SpatialRegularity.kinetic_shift → SpatialRegularity.smooth_shift → SpatialRegularity.smooth_curve
+SpatialRegularity.spatial_regularity → SpatialRegularity.profiles_orbit → SpatialRegularity.orbit_from_ends → SpatialRegularity.smooth_weighted_orbit → SpatialRegularity.kinetic_shift → SpatialRegularity.Akin_injective → Shock.Fredholm.transport_injective

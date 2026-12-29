@@ -1,0 +1,1 @@
+Identical theorem type HardSphereShock.analytic_profile

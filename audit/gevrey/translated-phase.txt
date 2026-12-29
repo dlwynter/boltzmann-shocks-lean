@@ -1,0 +1,25 @@
+centred_reference : ∀ (b : Lifting),
+  (∀ (q : Moments), moments (b q) = q) →
+    ∃ A > 0,
+      ∀ᶠ (m : ℝ) in weakMach,
+        ∀ (F : BVelocity),
+          shock m F →
+            (∃ z, F = weakReference b m + (position z).toBCF ∧ ‖position z‖ ≤ A * (m - 1) ^ 2) ∧
+              ‖F - weakReference b m‖ ≤ A * (m - 1) ^ 2 ∧
+                ∀ (y : ℝ), ‖stretch m (⇑F) y - stretch m (⇑(weakReference b m)) y‖ ≤ A * (m - 1) ^ 2
+translated_phase : ∀ (b : Lifting),
+  (∀ (q : Moments), moments (b q) = q) →
+    ∃ ε₀ > 0,
+      ∃ r > 0,
+        ∃ K > 0,
+          ∀ (m : ℝ),
+            0 < m - 1 →
+              m - 1 ≤ ε₀ →
+                ∀ (F : BVelocity),
+                  shock m F →
+                    ∀ s ∈ Icc 0 r,
+                      ∀ (z : KineticDomain),
+                        ‖position z‖ ≤
+                          K * (|density (stretch m (⇑(position z)) s)| + ‖(kinetic (shockField b F)) z‖ / (m - 1))
+'Shock.Fredholm.Gevrey.centred_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shock.Fredholm.Gevrey.translated_phase' depends on axioms: [propext, Classical.choice, Quot.sound]

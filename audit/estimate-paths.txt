@@ -1,0 +1,15 @@
+Shock.uniform_moments → Shock.Profile.fourth_flux
+Shock.uniform_moments → Shock.Profile.first_of_bulk_three
+Shock.uniform_moments → Shock.Profile.recover_fourth
+Shock.uniform_moments → Shock.uniform_density → Shock.uniform_normal_flux
+Shock.uniform_moments → Shock.uniform_density → Shock.Profile.peak_strip
+Shock.uniform_moments → Shock.uniform_density → Shock.density_point → Shock.short_intervals
+Shock.uniform_moments → Shock.uniform_density → Shock.Profile.peak_strip → Shock.Profile.slab_mass
+Shock.uniform_moments → Shock.Profile.recover_fourth → Shock.Profile.high_cone_mass → Shock.Fluxes.high_floor
+Shock.uniform_moments → Shock.Profile.fourth_flux → Shock.Profile.average_fourth → Shock.Fluxes.fourth_cost → Shock.Fluxes.taper_coercive
+Shock.uniform_moments → Shock.uniform_density → Shock.Profile.strip_growth → Shock.Profile.spend → Shock.Equation.entropy → Shock.second_law
+Shock.uniform_moments → Shock.Profile.fourth_flux → Shock.Profile.average_fourth → Shock.Fluxes.fourth_cost → Shock.Fluxes.taper_coercive → Shock.Fluxes.taper_change → Shock.Taper.pair_bound
+HardSphereShock.weak_uniqueness → Shock.weak_profile_uniqueness → Shock.Fredholm.exhaustive_weak → Shock.Fredholm.starting_shock → Shock.Fredholm.signed_start
+HardSphereShock.weak_uniqueness → Shock.weak_profile_uniqueness → Shock.Assembly.sonic_limit_full → Shock.sonic_limit → Shock.local_profile_compactness → Shock.uniform_moments
+HardSphereShock.weak_uniqueness → Shock.weak_profile_uniqueness → Shock.Fredholm.exhaustive_weak → Shock.Fredholm.fixed_neighborhood_unique → Shock.Fredholm.small_coefficient → Shock.Fredholm.weighted_coercive → Shock.Fredholm.bordered_estimate → Shock.Fredholm.triangle_bound → Shock.Fredholm.split_path → Shock.Fredholm.shifted_inverse → Shock.Fredholm.shifted_regular → Shock.Fredholm.Gas.sonic_liouville → Shock.Fredholm.Gas.corrected_kernel
+HardSphereShock.weak_uniqueness → Shock.weak_profile_uniqueness → Shock.Fredholm.exhaustive_weak → Shock.Fredholm.fixed_neighborhood_unique → Shock.Fredholm.small_coefficient → Shock.Fredholm.weighted_coercive → Shock.Fredholm.bordered_estimate → Shock.Fredholm.triangle_bound → Shock.Fredholm.split_path → Shock.Fredholm.shifted_inverse → Shock.Fredholm.shifted_regular → Shock.Fredholm.Gas.sonic_liouville → Shock.Fredholm.Gas.corrected_kernel → Shock.Fredholm.Gas.corrected_liouville
